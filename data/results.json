@@ -296,7 +296,7 @@
       "vol_150d": 109.38,
       "trading_value": 11.0,
       "source": "値上がり率",
-      "material_text": "[ニュース] インフォメティス(株)【281A】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 前週末27日に「買われた株！」総ザライ ―本日につながる期待株は？―(株探ニュース) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -647,7 +647,7 @@
       "vol_150d": 149.28,
       "trading_value": 4.1,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)ユビキタスＡＩ【3858】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ユビキタスＡＩ【3858】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1349,7 +1349,7 @@
       "vol_150d": 36.36,
       "trading_value": 0.4,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)ヴィクトン【3840】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -6425,7 +6425,7 @@
       "vol_150d": 137.41,
       "trading_value": 2118.9,
       "source": "売買代金",
-      "material_text": "[ニュース] ソフトバンクグループ (9984) の株価・株式 - QUICK Money World",
+      "material_text": "[ニュース] ソフトバンクグループ(株)【9984】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -12964,6 +12964,33 @@
       "material_all": ""
     },
     {
+      "code": "7438",
+      "name": "コンドーテック",
+      "market": "プライム（内国株式）",
+      "close": 1653.0,
+      "change_pct": -3.16,
+      "market_cap": 425.0,
+      "ytd_perf": 9.46,
+      "year_start_price": 1510.2,
+      "intraday_vol": 3.81,
+      "vol_3d": 5.38,
+      "vol_5d": 5.52,
+      "vol_20d": 9.51,
+      "vol_30d": 9.9,
+      "vol_40d": 11.76,
+      "vol_50d": 12.4,
+      "vol_60d": 12.66,
+      "vol_80d": 22.57,
+      "vol_100d": 23.84,
+      "vol_120d": 29.74,
+      "vol_150d": 29.19,
+      "trading_value": 0.6,
+      "source": "出来高",
+      "material_text": "",
+      "material_url": "",
+      "material_all": ""
+    },
+    {
       "code": "3865",
       "name": "北越コーポレーション",
       "market": "プライム（内国株式）",
@@ -17765,7 +17792,7 @@
       "vol_150d": 48.37,
       "trading_value": 856.2,
       "source": "売買代金",
-      "material_text": "[ニュース] 三菱重工業(株)【7011】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 三菱重工業(株)【7011】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -22657,6 +22684,33 @@
       "material_all": ""
     },
     {
+      "code": "2742",
+      "name": "ハローズ",
+      "market": "プライム（内国株式）",
+      "close": 3605.0,
+      "change_pct": -2.7,
+      "market_cap": 770.0,
+      "ytd_perf": -19.36,
+      "year_start_price": 4470.6,
+      "intraday_vol": 2.83,
+      "vol_3d": 4.91,
+      "vol_5d": 4.95,
+      "vol_20d": 10.1,
+      "vol_30d": 10.9,
+      "vol_40d": 10.79,
+      "vol_50d": 13.08,
+      "vol_60d": 14.94,
+      "vol_80d": 14.9,
+      "vol_100d": 16.18,
+      "vol_120d": 15.96,
+      "vol_150d": 20.31,
+      "trading_value": 1.4,
+      "source": "出来高",
+      "material_text": "",
+      "material_url": "",
+      "material_all": ""
+    },
+    {
       "code": "6176",
       "name": "ブランジスタ",
       "market": "スタンダード（内国株式）",
@@ -26324,7 +26378,7 @@
       "vol_150d": 38.64,
       "trading_value": 1010.5,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)みずほフィナンシャルグループ【8411】：板気配 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)みずほフィナンシャルグループ【8411】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -53702,7 +53756,7 @@
       "vol_150d": 35.01,
       "trading_value": 816.6,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)三井住友フィナンシャルグループ【8316】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)三井住友フィナンシャルグループ【8316】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60724,7 +60778,7 @@
       "pts_price": 27.3,
       "pts_change_pct": 1.11,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)ジャパンディスプレイ【6740】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ジャパンディスプレイ【6740】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60796,7 +60850,7 @@
       "pts_price": 194.0,
       "pts_change_pct": 1.04,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)坪田ラボ【4890】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60856,7 +60910,7 @@
       "pts_price": 2450.3,
       "pts_change_pct": 1.0,
       "source": "PTS上昇",
-      "material_text": "[ニュース] リケンテクノス(株)【4220】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] リケンテクノス（4220）、上期売上高・各段階利益が6期連続で過去最高を更新 - ログミーFinance",
       "material_url": "",
       "material_all": ""
     },
@@ -60868,7 +60922,7 @@
       "pts_price": 515.0,
       "pts_change_pct": 0.98,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＶＴホールディングス(株)【7593】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＶＴホールディングス(株)【7593】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60892,7 +60946,7 @@
       "pts_price": 1290.0,
       "pts_change_pct": 0.98,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 三菱倉庫(株)【9301】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61228,7 +61282,7 @@
       "pts_price": 22.2,
       "pts_change_pct": -3.48,
       "source": "PTS下落",
-      "material_text": "[ニュース] ジーイエット(株)【7603】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ジーイエット(株)【7603】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61444,7 +61498,7 @@
       "pts_price": 44.8,
       "pts_change_pct": -2.61,
       "source": "PTS下落",
-      "material_text": "[ニュース] Ｂｉｔｃｏｉｎ Ｊａｐａｎ(株)【8105】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] Ｂｉｔｃｏｉｎ Ｊａｐａｎ(株)【8105】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61612,7 +61666,7 @@
       "pts_price": 38.1,
       "pts_change_pct": -2.31,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ＲＶＨ【6786】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＲＶＨ【6786】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61660,7 +61714,7 @@
       "pts_price": 44.0,
       "pts_change_pct": -2.22,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ファンペップ【4881】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61936,7 +61990,7 @@
       "pts_price": 1300.0,
       "pts_change_pct": -1.81,
       "source": "PTS下落",
-      "material_text": "[ニュース] フィード・ワン(株)【2060】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] フィード・ワン(株)【2060】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62020,7 +62074,7 @@
       "pts_price": 525.0,
       "pts_change_pct": -1.69,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ショーケース【3909】：株価チャート - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ショーケース【3909】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     }
