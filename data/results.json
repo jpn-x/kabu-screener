@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:26:00+09:00",
-  "updated_at_display": "12/01 16:26",
+  "updated_at": "2026-12-01T16:45:00+09:00",
+  "updated_at_display": "12/01 16:45",
   "count": 2172,
   "stocks": [
     {
@@ -404,7 +404,7 @@
       "vol_150d": 92.41,
       "trading_value": 17.4,
       "source": "高ボラ",
-      "material_text": "[ニュース] ＶＡＬＵＥＮＥＸ(株)【4422】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＶＡＬＵＥＮＥＸ(株)【4422】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -458,7 +458,7 @@
       "vol_150d": 345.32,
       "trading_value": 86.5,
       "source": "値上がり率",
-      "material_text": "[ニュース] データセクション(株) | 3905.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_text": "[ニュース] データセクション(株)【3905】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナン",
       "material_url": "",
       "material_all": ""
     },
@@ -728,7 +728,7 @@
       "vol_150d": 133.78,
       "trading_value": 0.5,
       "source": "高ボラ",
-      "material_text": "[ニュース] ＧＭＯプライム・ストラテジー(株)【5250】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo",
+      "material_text": "[ニュース] ＊高砂熱－SMBC日興が投資判断を「1」継続、目標株価5250円→5350円 - TradingView",
       "material_url": "",
       "material_all": ""
     },
@@ -1214,7 +1214,7 @@
       "vol_150d": 21.38,
       "trading_value": 0.4,
       "source": "高ボラ",
-      "material_text": "[ニュース] グランディーズ[3261]：株主優待の一部内容変更に関するお知らせ 2025年12月22日(適時開示) ：日経会社情報D",
+      "material_text": "[ニュース] グランディーズ（3261）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LI",
       "material_url": "",
       "material_all": ""
     },
@@ -1538,7 +1538,7 @@
       "vol_150d": 35.29,
       "trading_value": 3.4,
       "source": "高ボラ",
-      "material_text": "[ニュース] 藤倉化成（4620）の記事・開示 - Tokyo Brief",
+      "material_text": "[ニュース] 藤倉化成(株)【4620】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1754,7 +1754,7 @@
       "vol_150d": 280.92,
       "trading_value": 0.5,
       "source": "出来高",
-      "material_text": "[ニュース] 牧田　伸一が株式会社アイズ＜5242＞株式の変更報告書を提出（保有減少） - ｄメニューニュース",
+      "material_text": "[ニュース] (株)アイズ【5242】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -2051,7 +2051,7 @@
       "vol_150d": 89.81,
       "trading_value": 43.7,
       "source": "出来高",
-      "material_text": "[ニュース] Sansan, Inc.（4443/JPY）の株価予想：2026年および2030〜2040年 - Traders Uni",
+      "material_text": "[ニュース] Ｓａｎｓａｎ(株)【4443】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -2591,7 +2591,7 @@
       "vol_150d": 294.38,
       "trading_value": 1694.4,
       "source": "売買代金",
-      "material_text": "[ニュース] 太陽誘電 (6976) の株価・株式 - QUICK Money World",
+      "material_text": "[ニュース] 野村證券株式会社とノムラ　インターナショナル　ピーエルシー（NOMURA　INTERNATIONAL　PLC）他1者が太",
       "material_url": "",
       "material_all": ""
     },
@@ -4022,7 +4022,7 @@
       "vol_150d": 186.74,
       "trading_value": 1402.9,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)村田製作所【6981】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)村田製作所【6981】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -4346,7 +4346,7 @@
       "vol_150d": 73.65,
       "trading_value": 2003.1,
       "source": "売買代金",
-      "material_text": "[ニュース] レーザーテック（6920）の株価は減益でもなぜ反発？今後を左右する受注と新製品 - 日本投資機構株式会社",
+      "material_text": "[ニュース] レーザーテック[6920]の株価・株主優待など。 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -5129,7 +5129,7 @@
       "vol_150d": 79.37,
       "trading_value": 363.1,
       "source": "売買代金",
-      "material_text": "[ニュース] パナソニック ホールディングス (6752) の株価・株式 - QUICK Money World",
+      "material_text": "[ニュース] パナソニック(株)【6752】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -5264,7 +5264,7 @@
       "vol_150d": 74.54,
       "trading_value": 883.7,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ディスコ【6146】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ディスコ (6146) の株価・株式 - QUICK Money World",
       "material_url": "",
       "material_all": ""
     },
@@ -5966,7 +5966,7 @@
       "vol_150d": 88.9,
       "trading_value": 393.8,
       "source": "売買代金",
-      "material_text": "[ニュース] 日経平均は373円高、米エヌビディアのフアンCEOの議会証言などに関心(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] TDK【6762】対中関係悪化が逆風、株価2割安で今後は？ 業績は8年ぶり最高益をさらに更新か 手薄のAIエコシステムに",
       "material_url": "",
       "material_all": ""
     },
@@ -6101,7 +6101,7 @@
       "vol_150d": 84.15,
       "trading_value": 401.6,
       "source": "売買代金",
-      "material_text": "[ニュース] JX金属（5016）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_text": "[ニュース] ＪＸ金属(株)【5016】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -15038,7 +15038,7 @@
       "vol_150d": 33.79,
       "trading_value": 836.3,
       "source": "売買代金",
-      "material_text": "[ニュース] 7974 任天堂 - 株探",
+      "material_text": "[ニュース] 任天堂 | 7974.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -21329,7 +21329,7 @@
       "vol_150d": 36.66,
       "trading_value": 51.1,
       "source": "出来高",
-      "material_text": "[ニュース] 小林製薬－急落 同社の非公開化が頓挫との報道を材料視(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 小林製薬（4967）、27期連続の「増配」を発表し、年間配当は27期で21.2倍に増加！ 2026年12月期は前期比2円",
       "material_url": "",
       "material_all": ""
     },
@@ -24569,7 +24569,7 @@
       "vol_150d": 72.16,
       "trading_value": 261.3,
       "source": "売買代金",
-      "material_text": "[ニュース] オリエンタルランド株(4661)の今後｜チケット値上げは利益と株価にどう効くか - 日本投資機構株式会社",
+      "material_text": "[ニュース] オリエンタルランド | 4661.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -28781,7 +28781,7 @@
       "vol_150d": 50.59,
       "trading_value": 680.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 三菱重工業(株)【7011】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 三菱重工業(株)【7011】：株価・株式情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -31022,7 +31022,7 @@
       "vol_150d": 27.14,
       "trading_value": 637.5,
       "source": "売買代金",
-      "material_text": "[ニュース] トヨタ自動車(株)【7203】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] トヨタ自動車(株)【7203】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -32399,9 +32399,9 @@
       "vol_150d": 38.73,
       "trading_value": 334.9,
       "source": "売買代金",
-      "material_text": "[ニュース] 信越化学工業(株)【4063】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
-      "material_url": "",
-      "material_all": ""
+      "material_text": "[IR/本日] 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ",
+      "material_url": "https://www.release.tdnet.info/inbs/140120261201589566.pdf",
+      "material_all": "[本日] 自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ"
     },
     {
       "code": "4439",
@@ -38474,7 +38474,7 @@
       "vol_150d": 45.31,
       "trading_value": 429.1,
       "source": "売買代金",
-      "material_text": "[ニュース] JT(2914)、ロシア事業の損失計上で｢減配｣を発表、配当利回り3.4％に！ 年間配当は前回予想から25％減、2026",
+      "material_text": "[ニュース] ＪＴ【2914】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -44549,7 +44549,7 @@
       "vol_150d": 38.26,
       "trading_value": 959.3,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)三菱ＵＦＪフィナンシャル・グループ【8306】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)三菱ＵＦＪフィナンシャル・グループ【8306】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイ",
       "material_url": "",
       "material_all": ""
     },
@@ -58717,7 +58717,7 @@
       "pts_price": 962.0,
       "pts_change_pct": 10.96,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 共和レザー(株)【3553】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 共和レザー(株)【3553】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -58813,7 +58813,7 @@
       "pts_price": 282.0,
       "pts_change_pct": 5.22,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)トラース・オン・プロダクト【6696】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -58837,7 +58837,7 @@
       "pts_price": 819.0,
       "pts_change_pct": 4.33,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＶＡＬＵＥＮＥＸ(株)【4422】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＶＡＬＵＥＮＥＸ(株)【4422】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -58921,7 +58921,7 @@
       "pts_price": 789.0,
       "pts_change_pct": 3.41,
       "source": "PTS上昇",
-      "material_text": "[ニュース] データセクション(株) | 3905.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_text": "[ニュース] データセクション(株)【3905】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナン",
       "material_url": "",
       "material_all": ""
     },
@@ -58957,7 +58957,7 @@
       "pts_price": 2930.1,
       "pts_change_pct": 3.06,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 日経225先物：9日夜間取引寄り付き＝70円高、6万7990円 - 株探",
+      "material_text": "[ニュース] グローブライド(株)【7990】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -58969,7 +58969,7 @@
       "pts_price": 1080.0,
       "pts_change_pct": 2.96,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)バルニバービ【3418】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] バルニバービ[3418]：株式給付信託（J-ESOP）「PoC（Power of Cafe）Stock 制度」の導入及び",
       "material_url": "",
       "material_all": ""
     },
@@ -59173,7 +59173,7 @@
       "pts_price": 6729.0,
       "pts_change_pct": 2.26,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] エフィッシモ　キャピタル　マネージメント　ピーティーイー　エルティーディー(Effissimo Capital Mana",
       "material_url": "",
       "material_all": ""
     },
@@ -59185,9 +59185,9 @@
       "pts_price": 5520.0,
       "pts_change_pct": 2.22,
       "source": "PTS上昇",
-      "material_text": "[IR/本日] 2027年３月期　月次前年比速報に関するお知らせ",
-      "material_url": "https://www.release.tdnet.info/inbs/140120261201589627.pdf",
-      "material_all": "[本日] 2027年３月期　月次前年比速報に関するお知らせ"
+      "material_text": "[ニュース] (株)ワークマン【7564】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
+      "material_all": ""
     },
     {
       "code": "3672",
@@ -59401,7 +59401,7 @@
       "pts_price": 5525.5,
       "pts_change_pct": 1.57,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＭＳ＆ＡＤインシュアランスグループホールディングス(株)【8725】：企業情報（決算時期・代表者名・大株主情報・IR動画",
       "material_url": "",
       "material_all": ""
     },
@@ -59425,7 +59425,7 @@
       "pts_price": 2491.0,
       "pts_change_pct": 1.55,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 千葉銀行 (8331) の株価・株式 - QUICK Money World",
       "material_url": "",
       "material_all": ""
     },
@@ -59485,7 +59485,7 @@
       "pts_price": 497.0,
       "pts_change_pct": 1.43,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ＦＲＯＮＴＥＯ【2158】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -59569,7 +59569,7 @@
       "pts_price": 1596.0,
       "pts_change_pct": 1.27,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 日本エコシステム(株)【9249】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日本エコシステム（9249）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - L",
       "material_url": "",
       "material_all": ""
     },
@@ -59605,7 +59605,7 @@
       "pts_price": 82.0,
       "pts_change_pct": 1.23,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ソースネクスト[4344]：連結子会社であるポケトーク株式会社の香川県における官民連携協定への参画に関するお知らせ 20",
+      "material_text": "[ニュース] ソースネクスト(株)【4344】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -59809,7 +59809,7 @@
       "pts_price": 207.0,
       "pts_change_pct": -4.17,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)フライトソリューションズ【3753】：板気配 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -59821,7 +59821,7 @@
       "pts_price": 2600.0,
       "pts_change_pct": -4.17,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] アジアクエスト(株)【4261】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60037,7 +60037,7 @@
       "pts_price": 143.0,
       "pts_change_pct": -2.05,
       "source": "PTS下落",
-      "material_text": "[ニュース] トップカルチャー[7640]：上場維持基準への適合及び当社株式の監理銘柄（確認中）指定解除に関するお知らせ 2026年1",
+      "material_text": "[ニュース] トップカルチャー (7640) : 株主優待・優待利回り [TOP CULTURE] - みんかぶ",
       "material_url": "",
       "material_all": ""
     },
@@ -60109,7 +60109,7 @@
       "pts_price": 3685.5,
       "pts_change_pct": -1.72,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] アドテック プラズマ テクノロジー(6668) 週足四本値 - 株探",
       "material_url": "",
       "material_all": ""
     },
@@ -60421,9 +60421,9 @@
       "pts_price": 38.5,
       "pts_change_pct": -1.28,
       "source": "PTS下落",
-      "material_text": "[ニュース] エスクリプトエナジー(株)【5721】：決算情報 - Yahoo!ファイナンス",
-      "material_url": "",
-      "material_all": ""
+      "material_text": "[IR/本日] 第11回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ",
+      "material_url": "https://www.release.tdnet.info/inbs/140120261201589993.pdf",
+      "material_all": "[本日] 第11回新株予約権（行使価額修正条項付）の月間行使状況に関するお知らせ"
     },
     {
       "code": "3624",
@@ -60457,7 +60457,7 @@
       "pts_price": 3207.5,
       "pts_change_pct": -1.22,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)三菱ＵＦＪフィナンシャル・グループ【8306】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)三菱ＵＦＪフィナンシャル・グループ【8306】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイ",
       "material_url": "",
       "material_all": ""
     },
@@ -60529,7 +60529,7 @@
       "pts_price": 460.5,
       "pts_change_pct": -1.18,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 中外鉱業(株)【1491】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60601,7 +60601,7 @@
       "pts_price": 1035.9,
       "pts_change_pct": -1.15,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ウェルス・マネジメント(株)【3772】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60661,7 +60661,7 @@
       "pts_price": 920.8,
       "pts_change_pct": -1.1,
       "source": "PTS下落",
-      "material_text": "[ニュース] 大同メタル工業(株)【7245】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 大同メタル工業(株)【7245】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
