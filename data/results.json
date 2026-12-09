@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T12:05:00+09:00",
-  "updated_at_display": "12/09 12:05",
-  "count": 1730,
+  "updated_at": "2026-12-09T12:25:00+09:00",
+  "updated_at_display": "12/09 12:25",
+  "count": 1729,
   "stocks": [
     {
       "code": "6081",
@@ -107,7 +107,7 @@
       "vol_150d": 121.94,
       "trading_value": 1.6,
       "source": "高ボラ",
-      "material_text": "",
+      "material_text": "[ニュース] 売れるネット広告社グループ(株)【9235】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!",
       "material_url": "",
       "material_all": ""
     },
@@ -1052,7 +1052,7 @@
       "vol_150d": 82.41,
       "trading_value": 0.4,
       "source": "出来高",
-      "material_text": "[ニュース] (株)フルッタフルッタ【2586】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -1997,7 +1997,7 @@
       "vol_150d": 279.08,
       "trading_value": 862.4,
       "source": "売買代金",
-      "material_text": "[ニュース] 大和アセットマネジメント株式会社が太陽誘電株式会社＜6976＞株式の変更報告書を提出（保有減少） - ｄメニューニュース",
+      "material_text": "[ニュース] 太陽誘電[6976]：TDK株式会社との業務提携に係る基本合意書締結に関するお知らせ 2026年9月29日(適時開示) ",
       "material_url": "",
       "material_all": ""
     },
@@ -2429,7 +2429,7 @@
       "vol_150d": 57.84,
       "trading_value": 71.3,
       "source": "出来高",
-      "material_text": "[ニュース] ニデック(株)【6594】：板気配 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -2806,33 +2806,6 @@
       "vol_120d": 140.57,
       "vol_150d": 118.64,
       "trading_value": 2.3,
-      "source": "出来高",
-      "material_text": "",
-      "material_url": "",
-      "material_all": ""
-    },
-    {
-      "code": "2492",
-      "name": "インフォマート",
-      "market": "プライム（内国株式）",
-      "close": 787.0,
-      "change_pct": 1.03,
-      "market_cap": 2098.0,
-      "ytd_perf": 95.17,
-      "year_start_price": 403.2,
-      "intraday_vol": 4.88,
-      "vol_3d": 6.88,
-      "vol_5d": 11.64,
-      "vol_20d": 25.03,
-      "vol_30d": 23.49,
-      "vol_40d": 25.07,
-      "vol_50d": 25.7,
-      "vol_60d": 26.03,
-      "vol_80d": 50.0,
-      "vol_100d": 78.98,
-      "vol_120d": 137.06,
-      "vol_150d": 115.2,
-      "trading_value": 4.7,
       "source": "出来高",
       "material_text": "",
       "material_url": "",
@@ -4724,7 +4697,7 @@
       "vol_150d": 92.99,
       "trading_value": 786.9,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] フジクラ【5803】株価掲示板｜投資家のコメント - Moomoo",
       "material_url": "",
       "material_all": ""
     },
@@ -17603,7 +17576,7 @@
       "vol_150d": 97.82,
       "trading_value": 98.3,
       "source": "出来高",
-      "material_text": "",
+      "material_text": "[ニュース] ルネサスエレクトロニクス(株)【6723】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -36487,7 +36460,7 @@
       "close": 4000.0,
       "change_pct": 0.25,
       "market_cap": 640.0,
-      "ytd_perf": 66.16,
+      "ytd_perf": 66.15,
       "year_start_price": 2407.4,
       "intraday_vol": 1.13,
       "vol_3d": 4.49,
@@ -46783,7 +46756,7 @@
       "pts_price": 68000.0,
       "pts_change_pct": 7.59,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 積水ハウス・リート投資法人【3309】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -47119,7 +47092,7 @@
       "pts_price": 815.0,
       "pts_change_pct": 2.64,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)菊池製作所【3444】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -47383,7 +47356,7 @@
       "pts_price": 153.6,
       "pts_change_pct": 1.72,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] ネクストウェア(株)【4814】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -47431,7 +47404,7 @@
       "pts_price": 126.8,
       "pts_change_pct": 1.44,
       "source": "PTS上昇",
-      "material_text": "[ニュース] エルグラム導入事例を紹介！インスタからLINEへ1,459人が登録 - アットプレス",
+      "material_text": "[ニュース] ガソリン補助対応…予備費1兆1459億円追加支出へ 11月に基金枯渇見込みのため（2026年10月29日掲載） - 日テ",
       "material_url": "",
       "material_all": ""
     },
@@ -47479,7 +47452,7 @@
       "pts_price": 152.0,
       "pts_change_pct": 1.33,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＲｅＹｕｕ Ｊａｐａｎ[9425]：（開示事項の経過）株式会社あいプロの株式取得（子会社化）に関する株式価値算定書取得及",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -47491,7 +47464,7 @@
       "pts_price": 24.3,
       "pts_change_pct": 1.25,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ソレイジア・ファーマ(株)【4597】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイ",
+      "material_text": "[ニュース] ソレイジア・ファーマ(株)【4597】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -47623,7 +47596,7 @@
       "pts_price": 111.7,
       "pts_change_pct": 1.09,
       "source": "PTS上昇",
-      "material_text": "[ニュース] TOPIXベア2倍上場投信【1356】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -47647,7 +47620,7 @@
       "pts_price": 915.4,
       "pts_change_pct": 1.04,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)京三製作所【6742】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -47659,7 +47632,7 @@
       "pts_price": 100.0,
       "pts_change_pct": 1.01,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 日本エンタープライズグループ(株)【4829】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -47743,7 +47716,7 @@
       "pts_price": 1595.0,
       "pts_change_pct": 0.95,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)ＱＤレーザ【6613】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＱＤレーザ【6613】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -47935,7 +47908,7 @@
       "pts_price": 128.0,
       "pts_change_pct": -3.03,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ステムリム【4599】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -48547,7 +48520,7 @@
       "pts_price": 7510.0,
       "pts_change_pct": -1.47,
       "source": "PTS下落",
-      "material_text": "[ニュース] 大和アセットマネジメント株式会社が太陽誘電株式会社＜6976＞株式の変更報告書を提出（保有減少） - ｄメニューニュース",
+      "material_text": "[ニュース] 太陽誘電[6976]：TDK株式会社との業務提携に係る基本合意書締結に関するお知らせ 2026年9月29日(適時開示) ",
       "material_url": "",
       "material_all": ""
     },
@@ -48835,7 +48808,7 @@
       "pts_price": 10422.0,
       "pts_change_pct": -1.12,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 日本マイクロニクス (6871) の株価・株式 - QUICK Money World",
       "material_url": "",
       "material_all": ""
     },
@@ -48883,7 +48856,7 @@
       "pts_price": 1010.0,
       "pts_change_pct": -1.08,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] Ｋｕｄａｎ(株)【4425】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
