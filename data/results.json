@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T12:05:00+09:00",
-  "updated_at_display": "12/14 12:05",
-  "count": 1832,
+  "updated_at": "2026-12-14T12:25:00+09:00",
+  "updated_at_display": "12/14 12:25",
+  "count": 1831,
   "stocks": [
     {
       "code": "6634",
@@ -539,7 +539,7 @@
       "vol_150d": 83.36,
       "trading_value": 1.1,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)ＦＵＮＤＩＮＮＯ【462A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＦＵＮＤＩＮＮＯ【462A】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -593,7 +593,7 @@
       "vol_150d": 40.0,
       "trading_value": 8.1,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)ランド【8918】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ランド【8918】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -620,7 +620,7 @@
       "vol_150d": 61.94,
       "trading_value": 27.6,
       "source": "値上がり率",
-      "material_text": "[ニュース] カンロ(株)【2216】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] カンロ(株)【2216】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1052,7 +1052,7 @@
       "vol_150d": 121.61,
       "trading_value": 10.3,
       "source": "出来高",
-      "material_text": "[ニュース] (株)ＥＲＴＨ Ｇｒｏｕｐ【6072】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＥＲＴＨ Ｇｒｏｕｐ【6072】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1133,7 +1133,7 @@
       "vol_150d": 57.36,
       "trading_value": 0.7,
       "source": "出来高",
-      "material_text": "[ニュース] オーミケンシ(株)【3111】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] オーミケンシ(株)【3111】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1943,7 +1943,7 @@
       "vol_150d": 102.43,
       "trading_value": 3.0,
       "source": "出来高",
-      "material_text": "[ニュース] インフォメティス(株)【281A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] インフォメティス(株)【281A】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1997,7 +1997,7 @@
       "vol_150d": 48.96,
       "trading_value": 0.8,
       "source": "出来高",
-      "material_text": "[ニュース] (株)ランドネット【2991】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ランドネット【2991】：適時開示情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -2780,7 +2780,7 @@
       "vol_150d": 95.35,
       "trading_value": 150.7,
       "source": "売買代金",
-      "material_text": "[ニュース] ルネサスエレクトロニクス(株)【6723】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -5156,7 +5156,7 @@
       "vol_150d": 114.0,
       "trading_value": 431.9,
       "source": "売買代金",
-      "material_text": "[ニュース] 古河電気工業(株)【5801】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 古河電気工業(株)【5801】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -5237,7 +5237,7 @@
       "vol_150d": 117.91,
       "trading_value": 227.7,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ【6525】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ【6525】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -6965,7 +6965,7 @@
       "vol_150d": 36.54,
       "trading_value": 346.9,
       "source": "売買代金",
-      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -7613,7 +7613,7 @@
       "vol_150d": 167.19,
       "trading_value": 386.5,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)村田製作所【6981】：株価チャート - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)村田製作所【6981】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -8747,7 +8747,7 @@
       "vol_150d": 50.38,
       "trading_value": 146.2,
       "source": "売買代金",
-      "material_text": "[ニュース] ＮＥＣ【6701】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＮＥＣ【6701】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -13094,7 +13094,7 @@
       "vol_150d": 31.82,
       "trading_value": 373.1,
       "source": "売買代金",
-      "material_text": "[ニュース] ファーストリテイリ（9983）9月度 国内ユニクロ売上推移速報を発表いたしました - 四季報オンライン",
+      "material_text": "[ニュース] 14時の日経平均は1984円安の5万7829円、ファストリが294.49円押し下げ(株探ニュース) - Yahoo!ファ",
       "material_url": "",
       "material_all": ""
     },
@@ -14093,7 +14093,7 @@
       "vol_150d": 50.48,
       "trading_value": 292.2,
       "source": "売買代金",
-      "material_text": "[ニュース] 富士通(株)【6702】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 富士通(株)【6702】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -15713,7 +15713,7 @@
       "vol_150d": 41.92,
       "trading_value": 122.1,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＦＯＯＤ ＆ ＬＩＦＥ ＣＯＭＰＡＮＩＥＳ【3563】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo",
       "material_url": "",
       "material_all": ""
     },
@@ -16982,7 +16982,7 @@
       "vol_150d": 25.19,
       "trading_value": 112.4,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ＩＮＰＥＸ【1605】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -17198,7 +17198,7 @@
       "vol_150d": 55.74,
       "trading_value": 111.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 武田薬品工業(株)【4502】：株価チャート - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -26540,7 +26540,7 @@
       "vol_150d": 165.98,
       "trading_value": 267.3,
       "source": "売買代金",
-      "material_text": "[ニュース] リクルートホールディングス6098株価リアルタイムチャート・掲示板・時間外取引 - Moomoo",
+      "material_text": "[ニュース] 株価が半年で「166％超」上昇…リクルートHD（6098）に買いが殺到している理由【注目の業種・銘柄一覧】 - トウシル",
       "material_url": "",
       "material_all": ""
     },
@@ -28732,33 +28732,6 @@
       "material_all": ""
     },
     {
-      "code": "2124",
-      "name": "ジェイエイシーリクルートメント",
-      "market": "プライム（内国株式）",
-      "close": 1154.0,
-      "change_pct": -0.86,
-      "market_cap": 1809.0,
-      "ytd_perf": 14.03,
-      "year_start_price": 1012.0,
-      "intraday_vol": 1.8,
-      "vol_3d": 3.31,
-      "vol_5d": 4.08,
-      "vol_20d": 9.72,
-      "vol_30d": 13.46,
-      "vol_40d": 15.16,
-      "vol_50d": 18.71,
-      "vol_60d": 27.2,
-      "vol_80d": 27.85,
-      "vol_100d": 36.77,
-      "vol_120d": 49.16,
-      "vol_150d": 50.74,
-      "trading_value": 1.5,
-      "source": "出来高",
-      "material_text": "",
-      "material_url": "",
-      "material_all": ""
-    },
-    {
       "code": "2938",
       "name": "オカムラ食品工業",
       "market": "スタンダード（内国株式）",
@@ -30320,7 +30293,7 @@
       "vol_150d": 29.34,
       "trading_value": 182.6,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)キーエンス【6861】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)キーエンス【6861】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49058,7 +49031,7 @@
       "vol_150d": 130.43,
       "trading_value": 22.4,
       "source": "出来高",
-      "material_text": "[ニュース] スバル興業(株)【9632】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -49513,7 +49486,7 @@
       "pts_price": 500.0,
       "pts_change_pct": 12.11,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)バロックジャパンリミテッド【3548】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)バロックジャパンリミテッド【3548】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49633,7 +49606,7 @@
       "pts_price": 943.0,
       "pts_change_pct": 5.6,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ACSL(6232)発行価格決定 - 日本経済新聞",
+      "material_text": "[ニュース] (株)ＡＣＳＬ【6232】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49657,7 +49630,7 @@
       "pts_price": 1530.0,
       "pts_change_pct": 5.52,
       "source": "PTS上昇",
-      "material_text": "[ニュース] カンロ(株)【2216】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] カンロ(株)【2216】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49681,7 +49654,7 @@
       "pts_price": 1317.0,
       "pts_change_pct": 4.52,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ベステラ(株)【1433】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ベステラ(株)【1433】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49861,7 +49834,7 @@
       "pts_price": 2030.0,
       "pts_change_pct": 3.49,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 古河電気工業(株)【5801】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 古河電気工業(株)【5801】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -49873,7 +49846,7 @@
       "pts_price": 1150.0,
       "pts_change_pct": 3.32,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)新日本科学【2395】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)新日本科学【2395】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50245,7 +50218,7 @@
       "pts_price": 3050.0,
       "pts_change_pct": 2.21,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＨＥＮＮＧＥ(株)【4475】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＨＥＮＮＧＥ(株)【4475】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50425,7 +50398,7 @@
       "pts_price": 1256.0,
       "pts_change_pct": 1.87,
       "source": "PTS上昇",
-      "material_text": "[ニュース] Ａｐｐｉｅｒ Ｇｒｏｕｐ(株)【4180】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] Ａｐｐｉｅｒ Ｇｒｏｕｐ(株)【4180】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50449,7 +50422,7 @@
       "pts_price": 935.0,
       "pts_change_pct": 1.85,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 松井証券(株)【8628】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50509,7 +50482,7 @@
       "pts_price": 8.2,
       "pts_change_pct": -8.89,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ランド【8918】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ランド【8918】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50629,7 +50602,7 @@
       "pts_price": 355.0,
       "pts_change_pct": -4.57,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ランドネット【2991】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ランドネット【2991】：適時開示情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50653,7 +50626,7 @@
       "pts_price": 16.3,
       "pts_change_pct": -4.12,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -50713,7 +50686,7 @@
       "pts_price": 130.4,
       "pts_change_pct": -3.41,
       "source": "PTS下落",
-      "material_text": "[ニュース] ガソリン補助対応…予備費1兆1459億円追加支出へ 11月に基金枯渇見込みのため（2026年10月29日掲載） - 日テ",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -50833,7 +50806,7 @@
       "pts_price": 567.0,
       "pts_change_pct": -2.58,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)エクスモーション【4394】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)エクスモーション【4394】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51001,7 +50974,7 @@
       "pts_price": 601.0,
       "pts_change_pct": -1.96,
       "source": "PTS下落",
-      "material_text": "[ニュース] 岡本硝子(株)【7746】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 岡本硝子(株)【7746】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51013,7 +50986,7 @@
       "pts_price": 55.9,
       "pts_change_pct": -1.93,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ヴィクトン【3840】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ヴィクトン【3840】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51145,7 +51118,7 @@
       "pts_price": 227.2,
       "pts_change_pct": -1.64,
       "source": "PTS下落",
-      "material_text": "[ニュース] オーミケンシ(株)【3111】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] オーミケンシ(株)【3111】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51157,7 +51130,7 @@
       "pts_price": 3290.6,
       "pts_change_pct": -1.48,
       "source": "PTS下落",
-      "material_text": "[ニュース] コスモエネルギーホールディングス(株)【5021】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] コスモエネルギーホールディングス(株)【5021】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51193,7 +51166,7 @@
       "pts_price": 680.0,
       "pts_change_pct": -1.45,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)コンヴァノ【6574】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)コンヴァノ【6574】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51373,7 +51346,7 @@
       "pts_price": 1209.0,
       "pts_change_pct": -1.14,
       "source": "PTS下落",
-      "material_text": "[ニュース] キュービーネットホールディングス(株)【6571】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] キュービーネットホールディングス(株)【6571】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51421,7 +51394,7 @@
       "pts_price": 315.5,
       "pts_change_pct": -1.1,
       "source": "PTS下落",
-      "material_text": "[ニュース] クリアル(株)【2998】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] クリアル(株)【2998】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -51469,7 +51442,7 @@
       "pts_price": 1618.5,
       "pts_change_pct": -1.07,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)エアトリ【6191】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)エアトリ【6191】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
