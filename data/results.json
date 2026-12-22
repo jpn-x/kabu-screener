@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T16:25:00+09:00",
-  "updated_at_display": "12/22 16:25",
+  "updated_at": "2026-12-22T16:44:00+09:00",
+  "updated_at_display": "12/22 16:44",
   "count": 2271,
   "stocks": [
     {
@@ -323,7 +323,7 @@
       "vol_150d": 202.53,
       "trading_value": 42.7,
       "source": "値上がり率",
-      "material_text": "[ニュース] メドレックス（4586）ストップ高161円の先に何がある？一時金はわずか50万ドル、それでも時価総額が1日で約36億円増",
+      "material_text": "[ニュース] (株)メドレックス【4586】：株つぶやき - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -8099,7 +8099,7 @@
       "vol_150d": 190.69,
       "trading_value": 11113.5,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 【285A キオクシア】9,400円 23.7万株の巨大買い板が0.2秒で消滅！1秒41億円の売り爆弾→直後に反発｜20",
       "material_url": "",
       "material_all": ""
     },
@@ -10367,7 +10367,7 @@
       "vol_150d": 218.92,
       "trading_value": 292.7,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ベイカレント【6532】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -16960,6 +16960,33 @@
       "material_all": ""
     },
     {
+      "code": "25935",
+      "name": "伊藤園第１種優先株式",
+      "market": "プライム（内国株式）",
+      "close": 1871.0,
+      "change_pct": 1.14,
+      "market_cap": 2157.0,
+      "ytd_perf": 6.29,
+      "year_start_price": 1760.3,
+      "intraday_vol": 2.86,
+      "vol_3d": 4.94,
+      "vol_5d": 5.11,
+      "vol_20d": 5.84,
+      "vol_30d": 5.82,
+      "vol_40d": 6.2,
+      "vol_50d": 6.13,
+      "vol_60d": 9.94,
+      "vol_80d": 9.97,
+      "vol_100d": 10.04,
+      "vol_120d": 10.69,
+      "vol_150d": 10.5,
+      "trading_value": 0.9,
+      "source": "出来高",
+      "material_text": "",
+      "material_url": "",
+      "material_all": ""
+    },
+    {
       "code": "4554",
       "name": "富士製薬工業",
       "market": "プライム（内国株式）",
@@ -17305,33 +17332,6 @@
       "vol_120d": 30.89,
       "vol_150d": 46.42,
       "trading_value": 0.8,
-      "source": "出来高",
-      "material_text": "",
-      "material_url": "",
-      "material_all": ""
-    },
-    {
-      "code": "268A",
-      "name": "リガク・ホールディングス",
-      "market": "プライム（内国株式）",
-      "close": 1377.0,
-      "change_pct": -3.03,
-      "market_cap": 3120.0,
-      "ytd_perf": 10.75,
-      "year_start_price": 1243.3,
-      "intraday_vol": 2.82,
-      "vol_3d": 6.36,
-      "vol_5d": 14.72,
-      "vol_20d": 22.95,
-      "vol_30d": 27.78,
-      "vol_40d": 35.7,
-      "vol_50d": 39.98,
-      "vol_60d": 50.71,
-      "vol_80d": 49.49,
-      "vol_100d": 58.11,
-      "vol_120d": 59.76,
-      "vol_150d": 83.47,
-      "trading_value": 12.4,
       "source": "出来高",
       "material_text": "",
       "material_url": "",
@@ -19628,7 +19628,7 @@
       "vol_150d": 84.91,
       "trading_value": 1454.1,
       "source": "売買代金",
-      "material_text": "[ニュース] 日経平均は278円安、韓国株安く東京市場の株価の重しに(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日経平均は407円安、米経済指標などに関心(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -33479,7 +33479,7 @@
       "vol_150d": 34.04,
       "trading_value": 218.9,
       "source": "売買代金",
-      "material_text": "[ニュース] 日本製鉄(株)【5401】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日本製鉄 (5401) の株価・株式 - QUICK Money World",
       "material_url": "",
       "material_all": ""
     },
@@ -61534,7 +61534,7 @@
       "pts_price": 14.5,
       "pts_change_pct": 3.57,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] エボ　ファンド（Evo Fund）とエボリューション・キャピタル・マネジメント・エルエルシー（Evolution Cap",
       "material_url": "",
       "material_all": ""
     },
@@ -61558,7 +61558,7 @@
       "pts_price": 960.0,
       "pts_change_pct": 3.21,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ラクス【3923】：適時開示情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61594,7 +61594,7 @@
       "pts_price": 165.0,
       "pts_change_pct": 3.12,
       "source": "PTS上昇",
-      "material_text": "[ニュース] メドレックス（4586）ストップ高161円の先に何がある？一時金はわずか50万ドル、それでも時価総額が1日で約36億円増",
+      "material_text": "[ニュース] (株)メドレックス【4586】：株つぶやき - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61690,7 +61690,7 @@
       "pts_price": 339.1,
       "pts_change_pct": 2.45,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ[7352]：TWOSTONE&Sonsグループ、日本航空株式会社の投資家向けAIチャットボッ",
       "material_url": "",
       "material_all": ""
     },
@@ -62110,9 +62110,9 @@
       "pts_price": 1739.0,
       "pts_change_pct": 1.28,
       "source": "PTS上昇",
-      "material_text": "[ニュース] Ｆスターズ(3687) 高速推論AIサービス「Fixstars Inference Cloud」にInkling 2 S",
-      "material_url": "",
-      "material_all": ""
+      "material_text": "[IR/本日] （再訂正・数値データ再訂正）2026年9月期 決算短信〔日本基準〕（連結）の一部訂正について",
+      "material_url": "https://www.release.tdnet.info/inbs/140120261222501022.pdf",
+      "material_all": "[本日] （再訂正・数値データ再訂正）2026年9月期 決算短信〔日本基準〕（連結）の一部訂正について"
     },
     {
       "code": "3968",
@@ -62242,7 +62242,7 @@
       "pts_price": 182.0,
       "pts_change_pct": 1.11,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ロボホーム(1435)配当異動 - 日本経済新聞",
+      "material_text": "[ニュース] robot home（1435）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト -",
       "material_url": "",
       "material_all": ""
     },
@@ -62374,7 +62374,7 @@
       "pts_price": 8.4,
       "pts_change_pct": -6.67,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ランド【8918】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62578,7 +62578,7 @@
       "pts_price": 28.1,
       "pts_change_pct": -3.1,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ソレイジア・ファーマ(株)【4597】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイ",
       "material_url": "",
       "material_all": ""
     },
@@ -62614,7 +62614,7 @@
       "pts_price": 1420.0,
       "pts_change_pct": -2.81,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 力の源ホールディングス（3561）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト ",
       "material_url": "",
       "material_all": ""
     },
@@ -62854,7 +62854,7 @@
       "pts_price": 29407.5,
       "pts_change_pct": -1.89,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 日経平均は278円安、韓国株安く東京市場の株価の重しに(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62878,7 +62878,7 @@
       "pts_price": 8387.0,
       "pts_change_pct": -1.85,
       "source": "PTS下落",
-      "material_text": "[ニュース] 日経平均は278円安、韓国株安く東京市場の株価の重しに(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日経平均は407円安、米経済指標などに関心(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62890,7 +62890,7 @@
       "pts_price": 108.0,
       "pts_change_pct": -1.82,
       "source": "PTS下落",
-      "material_text": "[ニュース] アライドアキ（6081）第三者割当増資 - 日本経済新聞",
+      "material_text": "[ニュース] アライドアーキテクツ(株)【6081】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイ",
       "material_url": "",
       "material_all": ""
     },
@@ -62914,7 +62914,7 @@
       "pts_price": 214.1,
       "pts_change_pct": -1.79,
       "source": "PTS下落",
-      "material_text": "[ニュース] フライトソリューションズ（3753）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+      "material_text": "[ニュース] (株)フライトソリューションズ【3753】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62950,7 +62950,7 @@
       "pts_price": 2980.1,
       "pts_change_pct": -1.74,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ローツェ(株)【6323】：株つぶやき - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -63046,7 +63046,7 @@
       "pts_price": 2426.0,
       "pts_change_pct": -1.62,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] GX ロボティクス＆AI-日本株式【2638】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
