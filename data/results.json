@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22T16:06:00+09:00",
-  "updated_at_display": "12/22 16:06",
-  "count": 2272,
+  "updated_at": "2026-12-22T16:25:00+09:00",
+  "updated_at_display": "12/22 16:25",
+  "count": 2271,
   "stocks": [
     {
       "code": "462A",
@@ -1079,7 +1079,7 @@
       "vol_150d": 135.66,
       "trading_value": 3.3,
       "source": "高ボラ",
-      "material_text": "[ニュース] プレイド(4165) 完全子会社である株式会社エモーションテックの吸収合併（簡易合併・略式合併）に向けた基本方針の取下げ",
+      "material_text": "[ニュース] プレイド[4165]：完全子会社である株式会社エモーションテックの吸収合併（簡易合併・略式合併）に向けた基本方針の取下げ",
       "material_url": "",
       "material_all": ""
     },
@@ -2969,7 +2969,7 @@
       "vol_150d": 111.26,
       "trading_value": 5119.6,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] ソフトバンクグループ (9984) の株価・株式 - QUICK Money World",
       "material_url": "",
       "material_all": ""
     },
@@ -8099,7 +8099,7 @@
       "vol_150d": 190.69,
       "trading_value": 11113.5,
       "source": "売買代金",
-      "material_text": "[ニュース] 【285A キオクシア】9,400円 23.7万株の巨大買い板が0.2秒で消滅！1秒41億円の売り爆弾→直後に反発｜20",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -10529,7 +10529,7 @@
       "vol_150d": 36.39,
       "trading_value": 608.7,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 三菱電機(株)【6503】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -11555,7 +11555,7 @@
       "vol_150d": 118.79,
       "trading_value": 507.7,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ【6525】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yah",
       "material_url": "",
       "material_all": ""
     },
@@ -14822,7 +14822,7 @@
       "vol_150d": 79.29,
       "trading_value": 472.7,
       "source": "売買代金",
-      "material_text": "[ニュース] 【アナリスト予想】ルネサスエレ、26年12月期経常予想。対前週3.6%上昇。(アイフィス株予報) - Yahoo!ファイ",
+      "material_text": "[ニュース] ルネサス---後場に入って失速、米アラスの買収発表も資金負担増など警戒視(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -16954,33 +16954,6 @@
       "vol_120d": 23.87,
       "vol_150d": 23.42,
       "trading_value": 0.7,
-      "source": "出来高",
-      "material_text": "",
-      "material_url": "",
-      "material_all": ""
-    },
-    {
-      "code": "25935",
-      "name": "伊藤園第１種優先株式",
-      "market": "プライム（内国株式）",
-      "close": 1871.0,
-      "change_pct": 1.14,
-      "market_cap": 2157.0,
-      "ytd_perf": 6.29,
-      "year_start_price": 1760.3,
-      "intraday_vol": 2.86,
-      "vol_3d": 4.94,
-      "vol_5d": 5.11,
-      "vol_20d": 5.84,
-      "vol_30d": 5.82,
-      "vol_40d": 6.2,
-      "vol_50d": 6.13,
-      "vol_60d": 9.94,
-      "vol_80d": 9.97,
-      "vol_100d": 10.04,
-      "vol_120d": 10.69,
-      "vol_150d": 10.5,
-      "trading_value": 0.9,
       "source": "出来高",
       "material_text": "",
       "material_url": "",
@@ -26000,7 +25973,7 @@
       "vol_150d": 42.02,
       "trading_value": 258.2,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 半導体株急落でも逆行高、JT（2914）を支える「値上げ力」と高配当の実力（2026年7月17日） - LIMO | く",
       "material_url": "",
       "material_all": ""
     },
@@ -34397,7 +34370,7 @@
       "vol_150d": 29.65,
       "trading_value": 247.5,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 三井物産(株)【8031】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61561,7 +61534,7 @@
       "pts_price": 14.5,
       "pts_change_pct": 3.57,
       "source": "PTS上昇",
-      "material_text": "[ニュース] エボ　ファンド（Evo Fund）とエボリューション・キャピタル・マネジメント・エルエルシー（Evolution Cap",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61585,7 +61558,7 @@
       "pts_price": 960.0,
       "pts_change_pct": 3.21,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)ラクス【3923】：適時開示情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61717,7 +61690,7 @@
       "pts_price": 339.1,
       "pts_change_pct": 2.45,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＴＷＯＳＴＯＮＥ＆Ｓｏｎｓ[7352]：TWOSTONE&Sonsグループ、日本航空株式会社の投資家向けAIチャットボッ",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62401,7 +62374,7 @@
       "pts_price": 8.4,
       "pts_change_pct": -6.67,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ランド【8918】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62605,7 +62578,7 @@
       "pts_price": 28.1,
       "pts_change_pct": -3.1,
       "source": "PTS下落",
-      "material_text": "[ニュース] ソレイジア・ファーマ(株)【4597】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイ",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62641,7 +62614,7 @@
       "pts_price": 1420.0,
       "pts_change_pct": -2.81,
       "source": "PTS下落",
-      "material_text": "[ニュース] 力の源ホールディングス（3561）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト ",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62881,7 +62854,7 @@
       "pts_price": 29407.5,
       "pts_change_pct": -1.89,
       "source": "PTS下落",
-      "material_text": "[ニュース] 日経平均は278円安、韓国株安く東京市場の株価の重しに(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62893,7 +62866,7 @@
       "pts_price": 15.7,
       "pts_change_pct": -1.88,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：株主優待 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62977,7 +62950,7 @@
       "pts_price": 2980.1,
       "pts_change_pct": -1.74,
       "source": "PTS下落",
-      "material_text": "[ニュース] ローツェ(株)【6323】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -63073,7 +63046,7 @@
       "pts_price": 2426.0,
       "pts_change_pct": -1.62,
       "source": "PTS下落",
-      "material_text": "[ニュース] GX ロボティクス＆AI-日本株式【2638】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
