@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T12:04:00+09:00",
-  "updated_at_display": "12/29 12:04",
-  "count": 1986,
+  "updated_at": "2026-12-29T12:25:00+09:00",
+  "updated_at_display": "12/29 12:25",
+  "count": 1987,
   "stocks": [
     {
       "code": "3807",
@@ -53,8 +53,8 @@
       "vol_150d": 84.93,
       "trading_value": 2.4,
       "source": "値上がり率",
-      "material_text": "[株探] Ｚａｉｆ、ETHステーキング「ステップアップキャンペーン」実施に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261228/140120261225504017/",
+      "material_text": "[ニュース] ＪＮグループ[6634]の株価・株主優待など。 - 日本経済新聞",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -80,8 +80,8 @@
       "vol_150d": 465.0,
       "trading_value": 21.8,
       "source": "値上がり率",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 101 銘柄　逆転＝ 28 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3624&b=n202612250910",
+      "material_text": "[ニュース] アクセルマーク(株)【3624】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -107,8 +107,8 @@
       "vol_150d": 141.98,
       "trading_value": 16.8,
       "source": "値上がり率",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=5240&b=n202612280741",
+      "material_text": "[ニュース] ｍｏｎｏＡＩ ｔｅｃｈｎｏｌｏｇｙ(株)【5240】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -134,8 +134,8 @@
       "vol_150d": 63.43,
       "trading_value": 16.7,
       "source": "値上がり率",
-      "material_text": "[株探] ＜動意株・２９日＞（前引け）＝アズジェント、ウェリタス、ＥＤＰ",
-      "material_url": "https://kabutan.jp/stock/news?code=130A&b=n202612290446",
+      "material_text": "[ニュース] Ｖｅｒｉｔａｓ Ｉｎ Ｓｉｌｉｃｏ[130A]：エーザイ株式会社のがん治療薬候補E7766に関する全世界独占ライセンス権",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -188,8 +188,8 @@
       "vol_150d": 468.69,
       "trading_value": 7.4,
       "source": "値上がり率",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 194 銘柄　売り＝ 66 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3909&b=n202612210893",
+      "material_text": "[ニュース] (株)ショーケース【3909】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -215,8 +215,8 @@
       "vol_150d": 270.46,
       "trading_value": 253.2,
       "source": "売買代金",
-      "material_text": "[株探] ＜動意株・２８日＞（前引け）＝サイバトラス、ヤーマン、ニチレイ",
-      "material_url": "https://kabutan.jp/stock/news?code=4498&b=n202612280421",
+      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -242,8 +242,8 @@
       "vol_150d": 86.84,
       "trading_value": 0.5,
       "source": "高ボラ",
-      "material_text": "[株探] ＰＲＩＳＭバについて、グロース・キャピタルは保有割合が5％を超えたと報告 [大量保有報告書]",
-      "material_url": "https://kabutan.jp/stock/news?code=206A&b=n202612240956",
+      "material_text": "[ニュース] (株)ＰＲＩＳＭ ＢｉｏＬａｂ【206A】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -269,8 +269,8 @@
       "vol_150d": 69.34,
       "trading_value": 1.3,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 128 銘柄　DC＝ 67 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=5026&b=n202612280745",
+      "material_text": "[ニュース] (株)トリプルアイズ【5026】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -296,8 +296,8 @@
       "vol_150d": 130.14,
       "trading_value": 80.9,
       "source": "高ボラ",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 サンリツ、サイバトラス、アサカ理研 (12月21日～25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4395&b=n202612260053",
+      "material_text": "[ニュース] (株)アクリート【4395】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -323,8 +323,8 @@
       "vol_150d": 82.14,
       "trading_value": 0.4,
       "source": "高ボラ",
-      "material_text": "[株探] 北浜ＣＰについて、Ado Plusは保有割合が減少したと報告 [変更報告書No.53]",
-      "material_url": "https://kabutan.jp/stock/news?code=2134&b=n202612251233",
+      "material_text": "[ニュース] 燦キャピタルマネージメント(株)【2134】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -377,8 +377,8 @@
       "vol_150d": 59.76,
       "trading_value": 6.5,
       "source": "高ボラ",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 サンリツ、サイバトラス、アサカ理研 (12月21日～25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4011&b=n202612260053",
+      "material_text": "[ニュース] (株)ヘッドウォータース【4011】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -404,8 +404,8 @@
       "vol_150d": 378.89,
       "trading_value": 577.2,
       "source": "売買代金",
-      "material_text": "[株探] オンコリスがＳ安ウリ気配、テロメライシン「２６年中の契約締結に至らない見込み」と開示",
-      "material_url": "https://kabutan.jp/stock/news?code=4588&b=n202612280640",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -431,8 +431,8 @@
       "vol_150d": 182.11,
       "trading_value": 0.7,
       "source": "高ボラ",
-      "material_text": "[株探] 今週の【上場来高値銘柄】富士フイルム、藤コンポ、ホーチキなど49銘柄",
-      "material_url": "https://kabutan.jp/stock/news?code=6159&b=n202612260057",
+      "material_text": "[ニュース] ミクロン精密(株)【6159】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -458,8 +458,8 @@
       "vol_150d": 103.08,
       "trading_value": 2.9,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 99 銘柄　売り＝ 34 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4260&b=n202612240888",
+      "material_text": "[ニュース] (株)ハイブリッドテクノロジーズ【4260】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -485,8 +485,8 @@
       "vol_150d": 539.73,
       "trading_value": 31.5,
       "source": "高ボラ",
-      "material_text": "[株探] ＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」１位にセキュアヴェ",
-      "material_url": "https://kabutan.jp/stock/news?code=3042&b=n202612220755",
+      "material_text": "[ニュース] (株)セキュアヴェイル【3042】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -512,8 +512,8 @@
       "vol_150d": 69.51,
       "trading_value": 1.2,
       "source": "高ボラ",
-      "material_text": "[株探] デルタフライについて、江島淸氏は保有割合が減少したと報告、保有株数は変わらず [変更報告書No.8]",
-      "material_url": "https://kabutan.jp/stock/news?code=4598&b=n202612280884",
+      "material_text": "[ニュース] Ｄｅｌｔａ－Ｆｌｙ Ｐｈａｒｍａ(株)【4598】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -539,8 +539,8 @@
       "vol_150d": 75.19,
       "trading_value": 4.4,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6775&b=n202612280741",
+      "material_text": "[ニュース] (株)ＴＢグループ【6775】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -566,8 +566,8 @@
       "vol_150d": 88.13,
       "trading_value": 18.3,
       "source": "高ボラ",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=5724&b=n202612280979",
+      "material_text": "[ニュース] (株)アサカ理研【5724】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -593,8 +593,8 @@
       "vol_150d": 73.03,
       "trading_value": 0.6,
       "source": "高ボラ",
-      "material_text": "[株探] カイオムについて、グロース・キャピタルは保有割合が5％を超えたと報告 [大量保有報告書]",
-      "material_url": "https://kabutan.jp/stock/news?code=4583&b=n202612280768",
+      "material_text": "[ニュース] (株)カイオム・バイオサイエンス【4583】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -620,8 +620,8 @@
       "vol_150d": 299.09,
       "trading_value": 2.0,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 101 銘柄　下抜け＝ 108 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8105&b=n202612250911",
+      "material_text": "[ニュース] Ｂｉｔｃｏｉｎ Ｊａｐａｎ(株)【8105】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -647,8 +647,8 @@
       "vol_150d": 105.95,
       "trading_value": 1.0,
       "source": "高ボラ",
-      "material_text": "[株探] 新興市場銘柄ダイジェスト:ZUUがストップ高、サイバートラストが大幅反落",
-      "material_url": "https://kabutan.jp/stock/news?code=2586&b=n202612230926",
+      "material_text": "[ニュース] (株)フルッタフルッタ【2586】：適時開示情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -674,8 +674,8 @@
       "vol_150d": 111.54,
       "trading_value": 0.6,
       "source": "高ボラ",
-      "material_text": "[株探] 東京証券取引所スタンダード市場への市場区分変更申請に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261222500718/",
+      "material_text": "[ニュース] ＷＩＺＥ[3664]の株価・株主優待など。 - 日本経済新聞",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -701,8 +701,8 @@
       "vol_150d": 135.93,
       "trading_value": 20.5,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=338A&b=n202612280743",
+      "material_text": "[ニュース] (株)ＺｅｎｍｕＴｅｃｈ【338A】：板気配 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -728,8 +728,8 @@
       "vol_150d": 110.7,
       "trading_value": 17.0,
       "source": "高ボラ",
-      "material_text": "[株探] 上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=3968&b=n202612270050",
+      "material_text": "[ニュース] セグエグループ(株)【3968】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -755,8 +755,8 @@
       "vol_150d": 50.0,
       "trading_value": 0.3,
       "source": "高ボラ",
-      "material_text": "[株探] 定款 2026/12/23",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225504181/",
+      "material_text": "[ニュース] (株)メディネット【2370】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -782,8 +782,8 @@
       "vol_150d": 40.0,
       "trading_value": 6.5,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 177 銘柄　DC＝ 51 銘柄　(12月8日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8918&b=n202612080892",
+      "material_text": "[ニュース] ランド（8918）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -809,8 +809,8 @@
       "vol_150d": 31.82,
       "trading_value": 0.5,
       "source": "高ボラ",
-      "material_text": "[株探] 第三者割当による第14回新株予約権及び、 第15回新株予約権の発行により調達した資金の使途変更に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596265/",
+      "material_text": "[ニュース] ＫＯＺＯホールディングス(株)【9973】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -836,8 +836,8 @@
       "vol_150d": 228.57,
       "trading_value": 16.8,
       "source": "値上がり率",
-      "material_text": "[株探] メドレックスが急落、「Ｂｏｎｄｌｉｄｏ」の上市時期を２７年第１四半期に延期",
-      "material_url": "https://kabutan.jp/stock/news?code=4586&b=n202612280309",
+      "material_text": "[ニュース] (株)メドレックス | 4586.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -863,8 +863,8 @@
       "vol_150d": 102.04,
       "trading_value": 0.4,
       "source": "高ボラ",
-      "material_text": "[株探] 第三者割当に係る株式譲渡報告書（新株式）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261228/140120261228504580/",
+      "material_text": "[ニュース] (株)海帆【3133】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -890,8 +890,8 @@
       "vol_150d": 48.84,
       "trading_value": 0.3,
       "source": "高ボラ",
-      "material_text": "[株探] ケミプロについて、Sudian Investment Co. Limitedは保有割合が増加したと報告 [変更報告書No",
-      "material_url": "https://kabutan.jp/stock/news?code=4960&b=n202612240777",
+      "material_text": "[ニュース] Sudian　Investment　Co.　Limitedがケミプロ化成株式会社＜4960＞株式の変更報告書を提出（保有",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -917,8 +917,8 @@
       "vol_150d": 89.26,
       "trading_value": 0.4,
       "source": "高ボラ",
-      "material_text": "[株探] 第11回定時株主総会招集ご通知",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261228/140120261223501859/",
+      "material_text": "[ニュース] (株)ＦＵＮＤＩＮＮＯ【462A】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナン",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -944,8 +944,8 @@
       "vol_150d": 54.23,
       "trading_value": 1.3,
       "source": "高ボラ",
-      "material_text": "[株探] インタートレが大幅３日続伸、デジタル証券取引システム構築案件の大口受注を獲得",
-      "material_url": "https://kabutan.jp/stock/news?code=3747&b=n202612280270",
+      "material_text": "[ニュース] (株)インタートレード【3747】：板気配 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -971,8 +971,8 @@
       "vol_150d": 100.94,
       "trading_value": 0.6,
       "source": "高ボラ",
-      "material_text": "[株探] ＲｅＹｕｕについて、Showcase Capitalは保有割合が減少したと報告、保有株数は変わらず [変更報告書No.0",
-      "material_url": "https://kabutan.jp/stock/news?code=9425&b=n202612251181",
+      "material_text": "[ニュース] 日本テレホン(株)【9425】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -998,8 +998,8 @@
       "vol_150d": 159.76,
       "trading_value": 8.0,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 238 銘柄　DC＝ 61 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4582&b=n202612240892",
+      "material_text": "[ニュース] シンバイオ製薬(株)【4582】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1025,8 +1025,8 @@
       "vol_150d": 544.36,
       "trading_value": 1.0,
       "source": "高ボラ",
-      "material_text": "[株探] 明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す",
-      "material_url": "https://kabutan.jp/stock/news?code=4052&b=n202612221246",
+      "material_text": "[ニュース] フィーチャ(株)【4052】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1052,8 +1052,8 @@
       "vol_150d": 210.76,
       "trading_value": 4.8,
       "source": "高ボラ",
-      "material_text": "[株探] 「Gomez IRサイトランキング2026」の発表について",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261222501111/",
+      "material_text": "[ニュース] ブロードバンドセキュリティ（4398）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1079,8 +1079,8 @@
       "vol_150d": 100.77,
       "trading_value": 5.9,
       "source": "高ボラ",
-      "material_text": "[株探] 当座貸越契約の締結に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502955/",
+      "material_text": "[ニュース] Ａｉロボティクス(株)【247A】：適時開示情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1106,8 +1106,8 @@
       "vol_150d": 220.85,
       "trading_value": 0.6,
       "source": "高ボラ",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 66 銘柄　売り＝ 41 銘柄　(12月8日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4240&b=n202612080890",
+      "material_text": "[ニュース] クラスターテクノロジー(株)【4240】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1133,8 +1133,8 @@
       "vol_150d": 118.02,
       "trading_value": 0.3,
       "source": "高ボラ",
-      "material_text": "[株探] SCS評価制度の評価機関および技術検証事業者に指定",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261224503135/",
+      "material_text": "[ニュース] GRCS（9250）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1160,8 +1160,8 @@
       "vol_150d": 46.05,
       "trading_value": 0.5,
       "source": "高ボラ",
-      "material_text": "[株探] 第三者割当による行使価額修正条項付株式会社宮入バルブ製作所第３回新株予約権（停止要項条項付）の月間行使状況に関するお知ら",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201589486/",
+      "material_text": "[ニュース] (株)宮入バルブ製作所【6495】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1187,8 +1187,8 @@
       "vol_150d": 64.41,
       "trading_value": 1.1,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 58 銘柄　逆転＝ 36 銘柄　(12月9日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4883&b=n202612090853",
+      "material_text": "[ニュース] (株)モダリス【4883】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1214,8 +1214,8 @@
       "vol_150d": 63.73,
       "trading_value": 5.6,
       "source": "出来高",
-      "material_text": "[株探] （開示事項の経過）連結子会社の破産手続開始の申立ての時期の変更に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261218/140120261113578981/",
+      "material_text": "[ニュース] (株)モンスターラボ【5255】：株つぶやき - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1241,8 +1241,8 @@
       "vol_150d": 75.69,
       "trading_value": 2.1,
       "source": "出来高",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 サンリツ、サイバトラス、アサカ理研 (12月21日～25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4387&b=n202612260053",
+      "material_text": "[ニュース] ＺＵＵ[4387]：当社連結子会社（株式会社ユニコーン）における第一種金融商品取引業（非上場有価証券特例仲介等業務）の変",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1268,8 +1268,8 @@
       "vol_150d": 107.65,
       "trading_value": 8.6,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 136 銘柄　逆転＝ 26 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6072&b=n202612280740",
+      "material_text": "[ニュース] (株)ＥＲＴＨ Ｇｒｏｕｐ【6072】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1295,8 +1295,8 @@
       "vol_150d": 108.87,
       "trading_value": 3.7,
       "source": "出来高",
-      "material_text": "[株探] Analyst Report Released by Shared Research Inc.",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261228/140120261228504442/",
+      "material_text": "[ニュース] クリングルファーマ(株)【4884】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1322,8 +1322,8 @@
       "vol_150d": 74.36,
       "trading_value": 0.4,
       "source": "出来高",
-      "material_text": "[株探] 主要仕入先との取引終了",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503860/",
+      "material_text": "[ニュース] エスクリプトエナジー(株)【5721】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1349,8 +1349,8 @@
       "vol_150d": 66.05,
       "trading_value": 0.7,
       "source": "出来高",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=7034&b=n202612280743",
+      "material_text": "[ニュース] プロレド・パートナーズ（7034）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1619,8 +1619,8 @@
       "vol_150d": 92.77,
       "trading_value": 28.7,
       "source": "出来高",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 181 銘柄　DC＝ 79 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6613&b=n202612210895",
+      "material_text": "[ニュース] (株)ＱＤレーザ【6613】：板気配 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1646,8 +1646,8 @@
       "vol_150d": 72.79,
       "trading_value": 2.5,
       "source": "出来高",
-      "material_text": "[株探] 第22回新株予約権（行使価額修正条項付）に係る行使停止指定期間延長の通知に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261222/140120261221500238/",
+      "material_text": "[ニュース] (株)キャンバス【4575】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1835,8 +1835,8 @@
       "vol_150d": 114.63,
       "trading_value": 30.7,
       "source": "出来高",
-      "material_text": "[株探] 明日の株式相場に向けて＝新章突入のサイバー防衛、耐量子が主役へ",
-      "material_url": "https://kabutan.jp/stock/news?code=3692&b=n202612211087",
+      "material_text": "[ニュース] FFRIセキュリティ（3692）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト -",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -1970,8 +1970,8 @@
       "vol_150d": 149.86,
       "trading_value": 79.3,
       "source": "出来高",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 255 銘柄　DC＝ 78 銘柄　(12月23日)",
-      "material_url": "https://kabutan.jp/stock/news?code=278A&b=n202612230890",
+      "material_text": "[ニュース] Ｔｅｒｒａ Ｄｒｏｎｅ(株)【278A】：板気配 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -2051,8 +2051,8 @@
       "vol_150d": 82.03,
       "trading_value": 13.3,
       "source": "出来高",
-      "material_text": "[株探] 明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す",
-      "material_url": "https://kabutan.jp/stock/news?code=6946&b=n202612221246",
+      "material_text": "[ニュース] 日本アビオニクス(株)【6946】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -2078,8 +2078,8 @@
       "vol_150d": 152.92,
       "trading_value": 10.7,
       "source": "値上がり率",
-      "material_text": "[株探] ＜動意株・２９日＞（前引け）＝アズジェント、ウェリタス、ＥＤＰ",
-      "material_url": "https://kabutan.jp/stock/news?code=4288&b=n202612290446",
+      "material_text": "[ニュース] アズジェント（4288）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -2348,8 +2348,8 @@
       "vol_150d": 54.25,
       "trading_value": 55.7,
       "source": "値上がり率",
-      "material_text": "[株探] 名村造は大幅高、オアシスが大量保有",
-      "material_url": "https://kabutan.jp/stock/news?code=7014&b=n202612290291",
+      "material_text": "[ニュース] オアシス　マネジメント　カンパニー　リミテッド（Oasis Management Company Ltd.）が株式会社名",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -2753,8 +2753,8 @@
       "vol_150d": 77.31,
       "trading_value": 1780.8,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6920&b=n202612280743",
+      "material_text": "[ニュース] レーザーテック(株)【6920】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -2780,8 +2780,8 @@
       "vol_150d": 61.11,
       "trading_value": 154.1,
       "source": "売買代金",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=6330&b=n202612280979",
+      "material_text": "[ニュース] 東洋エンジニアリング(株)【6330】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -3212,8 +3212,8 @@
       "vol_150d": 74.52,
       "trading_value": 1.8,
       "source": "出来高",
-      "material_text": "[株探] 上方修正“先回り”、27年3月期【業績上振れ】候補〔第2弾〕 40社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=7018&b=n202612101194",
+      "material_text": "[ニュース] 内海造船(株)【7018】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -4535,8 +4535,8 @@
       "vol_150d": 235.47,
       "trading_value": 17.7,
       "source": "値上がり率",
-      "material_text": "[株探] 明日の株式相場に向けて＝新章突入のサイバー防衛、耐量子が主役へ",
-      "material_url": "https://kabutan.jp/stock/news?code=3858&b=n202612211087",
+      "material_text": "[ニュース] (株)ユビキタス【3858】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -4832,8 +4832,8 @@
       "vol_150d": 68.62,
       "trading_value": 0.7,
       "source": "出来高",
-      "material_text": "[株探] セイファートについて、ダイナミックソリューショングループは保有割合が減少したと報告 [変更報告書No.1]",
-      "material_url": "https://kabutan.jp/stock/news?code=9213&b=n202612280892",
+      "material_text": "[ニュース] ダイナミックソリューショングループ株式会社が株式会社セイファート＜9213＞株式の変更報告書を提出（保有減少） - ｄメ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -5102,8 +5102,8 @@
       "vol_150d": 84.52,
       "trading_value": 475.3,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 54 銘柄　下抜け＝ 206 銘柄　(12月16日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6324&b=n202612160907",
+      "material_text": "[ニュース] (株)ハーモニック・ドライブ・システムズ【6324】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -5750,8 +5750,8 @@
       "vol_150d": 77.69,
       "trading_value": 2.9,
       "source": "出来高",
-      "material_text": "[株探] 法定事前開示書類（株式移転）（GMO AIコマースホールディングス株式会社）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261222501115/",
+      "material_text": "[ニュース] (株)ｐａｐｅｒｂｏｙ＆ｃｏ．【3633】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!フ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -6398,8 +6398,8 @@
       "vol_150d": 95.28,
       "trading_value": 354.7,
       "source": "売買代金",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 ユビＡＩ、児玉化、Ｈｍｃｏｍｍ (11月30日～12月4日)",
-      "material_url": "https://kabutan.jp/stock/news?code=5801&b=n202612050144",
+      "material_text": "[ニュース] 古河電気工業(株)【5801】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -6452,8 +6452,8 @@
       "vol_150d": 90.02,
       "trading_value": 0.5,
       "source": "出来高",
-      "material_text": "[株探] 人事異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596916/",
+      "material_text": "[ニュース] (株)ハイパー【3054】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -6884,8 +6884,8 @@
       "vol_150d": 78.2,
       "trading_value": 1.8,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 102 銘柄　下抜け＝ 45 銘柄　(12月18日)",
-      "material_url": "https://kabutan.jp/stock/news?code=7957&b=n202612180968",
+      "material_text": "[ニュース] フジコピアン（7957）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -7208,8 +7208,8 @@
       "vol_150d": 139.92,
       "trading_value": 110.3,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 155 銘柄　下抜け＝ 63 銘柄　(12月22日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3436&b=n202612221007",
+      "material_text": "[ニュース] (株)ＳＵＭＣＯ【3436】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -7478,8 +7478,8 @@
       "vol_150d": 69.72,
       "trading_value": 93.3,
       "source": "出来高",
-      "material_text": "[株探] Notice Regarding Reorganization of the Nomination and Compen",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261224503143/",
+      "material_text": "[ニュース] ミネベア(株)【6479】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -7802,8 +7802,8 @@
       "vol_150d": 38.33,
       "trading_value": 134.8,
       "source": "売買代金",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7013&b=n202612290250",
+      "material_text": "[ニュース] (株)ＩＨＩ【7013】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -8639,8 +8639,8 @@
       "vol_150d": 224.19,
       "trading_value": 484.7,
       "source": "売買代金",
-      "material_text": "[株探] 太陽誘電について、野村証は保有割合が減少したと報告 [変更報告書No.122]",
-      "material_url": "https://kabutan.jp/stock/news?code=6976&b=n202612100678",
+      "material_text": "[ニュース] 太陽誘電(株)【6976】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -8720,8 +8720,8 @@
       "vol_150d": 18.58,
       "trading_value": 0.4,
       "source": "出来高",
-      "material_text": "[株探] 富士山ＭＳについて、ＡＢＥＪＡは保有割合が増加したと報告 [変更報告書No.1]",
-      "material_url": "https://kabutan.jp/stock/news?code=3138&b=n202612250604",
+      "material_text": "[ニュース] (株)富士山マガジンサービス【3138】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -8828,8 +8828,8 @@
       "vol_150d": 44.83,
       "trading_value": 131.0,
       "source": "売買代金",
-      "material_text": "[株探] 来週の買い需要：すかいらーくなど",
-      "material_url": "https://kabutan.jp/stock/news?code=3197&b=n202612251320",
+      "material_text": "[ニュース] (株)すかいらーくホールディングス【3197】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -8963,8 +8963,8 @@
       "vol_150d": 64.6,
       "trading_value": 129.2,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4004&b=n202612280743",
+      "material_text": "[ニュース] (株)レゾナック・ホールディングス【4004】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -9719,8 +9719,8 @@
       "vol_150d": 80.74,
       "trading_value": 65.2,
       "source": "出来高",
-      "material_text": "[株探] MIRAINI Research Memo（2）：純粋持株会社として傘下の事業会社を統括",
-      "material_url": "https://kabutan.jp/stock/news?code=6723&b=n202612230561",
+      "material_text": "[ニュース] ルネサスエレクトロニクス(株)【6723】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!フ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -9773,8 +9773,8 @@
       "vol_150d": 166.98,
       "trading_value": 5135.1,
       "source": "売買代金",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=285A&b=n202612280979",
+      "material_text": "[ニュース] 東芝、キオクシアHD株保有率1割未満に（時事通信） - Yahoo!ニュース",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -10286,8 +10286,8 @@
       "vol_150d": 106.3,
       "trading_value": 1611.7,
       "source": "売買代金",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=9984&b=n202612280979",
+      "material_text": "[ニュース] ソフトバンクＧ－マイナス転換 オープンＡＩの売上高成長が鈍化と伝わる(トレーダーズ・ウェブ) - Yahoo!ファイナン",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -10583,8 +10583,8 @@
       "vol_150d": 46.16,
       "trading_value": 288.9,
       "source": "売買代金",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7011&b=n202612290250",
+      "material_text": "[ニュース] 三菱重工業(株)【7011】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -10637,8 +10637,8 @@
       "vol_150d": 94.42,
       "trading_value": 136.4,
       "source": "売買代金",
-      "material_text": "[株探] ＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」４位にＪＸ金属",
-      "material_url": "https://kabutan.jp/stock/news?code=5016&b=n202612290343",
+      "material_text": "[ニュース] ＪＸ金属 (5016) の株価・株式 - QUICK Money World",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -10772,8 +10772,8 @@
       "vol_150d": 111.91,
       "trading_value": 673.2,
       "source": "売買代金",
-      "material_text": "[株探] 法定事前開示書類（会社分割）（株式会社フジクラエナジーシステムズ）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502207/",
+      "material_text": "[ニュース] (株)フジクラ【5803】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -11042,8 +11042,8 @@
       "vol_150d": 104.44,
       "trading_value": 506.6,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 128 銘柄　DC＝ 67 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4062&b=n202612280745",
+      "material_text": "[ニュース] イビデン (4062) の株価・株式 - QUICK Money World",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -11582,8 +11582,8 @@
       "vol_150d": 70.33,
       "trading_value": 114.2,
       "source": "売買代金",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7012&b=n202612290250",
+      "material_text": "[ニュース] 川崎重工業(株)【7012】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -12014,8 +12014,8 @@
       "vol_150d": 31.64,
       "trading_value": 0.3,
       "source": "出来高",
-      "material_text": "[株探] ピクスタ：日本最大級の素材マーケットプレイスから撮影・AIアニメへ領域拡大、記念配当込みで利回り5.8％超え",
-      "material_url": "https://kabutan.jp/stock/news?code=3416&b=n202612251241",
+      "material_text": "[ニュース] ピクスタ(株)【3416】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -12041,8 +12041,8 @@
       "vol_150d": 43.42,
       "trading_value": 137.4,
       "source": "売買代金",
-      "material_text": "[株探] 来週の買い需要：すかいらーくなど",
-      "material_url": "https://kabutan.jp/stock/news?code=2702&b=n202612251320",
+      "material_text": "[ニュース] 日本マクドナルドホールディングス(株)【2702】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -12824,8 +12824,8 @@
       "vol_150d": 109.41,
       "trading_value": 165.6,
       "source": "売買代金",
-      "material_text": "[株探] 明日の株式相場に向けて＝評価変貌の自動車株に部品株は追従できるか",
-      "material_url": "https://kabutan.jp/stock/news?code=6525&b=n202612231109",
+      "material_text": "[ニュース] (株)ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ【6525】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yah",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -13040,8 +13040,8 @@
       "vol_150d": 70.55,
       "trading_value": 77.2,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 188 銘柄　下抜け＝ 55 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6506&b=n202612210891",
+      "material_text": "[ニュース] (株)安川電機【6506】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -13229,8 +13229,8 @@
       "vol_150d": 82.78,
       "trading_value": 444.6,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 155 銘柄　下抜け＝ 63 銘柄　(12月22日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6146&b=n202612221007",
+      "material_text": "[ニュース] (株)ディスコ【6146】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -14120,8 +14120,8 @@
       "vol_150d": 89.08,
       "trading_value": 539.1,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 238 銘柄　DC＝ 61 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8035&b=n202612240892",
+      "material_text": "[ニュース] 〔東京株式〕上げ幅拡大＝半導体関連株の一角を中心に上昇（29日前場中盤）（時事通信） - Yahoo!ニュース",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -14552,8 +14552,8 @@
       "vol_150d": 70.06,
       "trading_value": 2129.1,
       "source": "売買代金",
-      "material_text": "[株探] 明日の株式相場に向けて＝年末に駆け巡る自動車再編思惑、「日産自」の急反騰なるか",
-      "material_url": "https://kabutan.jp/stock/news?code=6857&b=n202612241102",
+      "material_text": "[ニュース] (株)アドバンテスト【6857】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -14579,8 +14579,8 @@
       "vol_150d": 69.61,
       "trading_value": 79.6,
       "source": "出来高",
-      "material_text": "[株探] Notice Concerning Aomori Owani Plant (Tentative Name) and Mi",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503917/",
+      "material_text": "[ニュース] (株)日本マイクロニクス【6871】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -15605,8 +15605,8 @@
       "vol_150d": 49.08,
       "trading_value": 88.1,
       "source": "出来高",
-      "material_text": "[株探] 商船三井など海運株が堅調、米キューバ攻撃による地政学リスク高まり市況巡る思惑",
-      "material_url": "https://kabutan.jp/stock/news?code=9101&b=n202612290326",
+      "material_text": "[ニュース] 日本郵船(株)【9101】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -16658,8 +16658,8 @@
       "vol_150d": 127.7,
       "trading_value": 255.4,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 128 銘柄　DC＝ 67 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6981&b=n202612280745",
+      "material_text": "[ニュース] (株)村田製作所【6981】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -17792,8 +17792,8 @@
       "vol_150d": 21.84,
       "trading_value": 0.4,
       "source": "出来高",
-      "material_text": "[株探] FCE---コーチ・エィとOEM契約、AIコーチング「FCE AI Coaching」を提供開始",
-      "material_url": "https://kabutan.jp/stock/news?code=9339&b=n202611110459",
+      "material_text": "[ニュース] コーチ・エィ（9339）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -20897,8 +20897,8 @@
       "vol_150d": 38.59,
       "trading_value": 87.0,
       "source": "出来高",
-      "material_text": "[株探] ＯＳＧ、三菱電◆今日のフィスコ注目銘柄◆",
-      "material_url": "https://kabutan.jp/stock/news?code=6503&b=n202612280027",
+      "material_text": "[ニュース] 三菱電機(株)【6503】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -22112,8 +22112,8 @@
       "vol_150d": 106.38,
       "trading_value": 96.7,
       "source": "出来高",
-      "material_text": "[株探] リクルートについて、米ブラックロックは保有割合が増加したと報告 [変更報告書No.3]",
-      "material_url": "https://kabutan.jp/stock/news?code=6098&b=n202612181113",
+      "material_text": "[ニュース] 株価が半年で「166％超」上昇…リクルートHD（6098）に買いが殺到している理由【注目の業種・銘柄一覧】 - トウシル",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -24095,7 +24095,7 @@
       "change_pct": 2.52,
       "market_cap": 3656.0,
       "ytd_perf": 37.48,
-      "year_start_price": 4934.6,
+      "year_start_price": 4934.5,
       "intraday_vol": 1.69,
       "vol_3d": 4.95,
       "vol_5d": 4.94,
@@ -25433,8 +25433,8 @@
       "vol_150d": 74.04,
       "trading_value": 94.4,
       "source": "出来高",
-      "material_text": "[株探] 世界に追いつき追い越せ、日本の勝ち筋「フィジカルAI」関連株リスト ＜株探トップ特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=6762&b=n202612190223",
+      "material_text": "[ニュース] ＴＤＫ (6762) の株価・株式 - QUICK Money World",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -26081,8 +26081,8 @@
       "vol_150d": 33.68,
       "trading_value": 102.2,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 99 銘柄　売り＝ 34 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8766&b=n202612240888",
+      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -27161,8 +27161,8 @@
       "vol_150d": 42.71,
       "trading_value": 284.5,
       "source": "売買代金",
-      "material_text": "[株探] 任天堂が３日続伸、持ち分法適用関連会社のＰＵＸを連結子会社化へ",
-      "material_url": "https://kabutan.jp/stock/news?code=7974&b=n202612250399",
+      "material_text": "[ニュース] 任天堂(株)【7974】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -27944,8 +27944,8 @@
       "vol_150d": 51.62,
       "trading_value": 16.8,
       "source": "値上がり率",
-      "material_text": "[株探] 定款 2027/01/01",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225504204/",
+      "material_text": "[ニュース] (株)堀場製作所【6856】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -28457,8 +28457,8 @@
       "vol_150d": 47.32,
       "trading_value": 92.6,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 188 銘柄　下抜け＝ 55 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6954&b=n202612210891",
+      "material_text": "[ニュース] ファナック(株)【6954】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -28646,8 +28646,8 @@
       "vol_150d": 57.75,
       "trading_value": 97.1,
       "source": "出来高",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=6701&b=n202612290250",
+      "material_text": "[ニュース] ＮＥＣ【6701】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -30941,8 +30941,8 @@
       "vol_150d": 31.14,
       "trading_value": 166.0,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 101 銘柄　売り＝ 35 銘柄　(12月23日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8411&b=n202612230888",
+      "material_text": "[ニュース] (株)みずほフィナンシャルグループ【8411】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -32155,6 +32155,33 @@
       "vol_120d": 25.22,
       "vol_150d": 24.39,
       "trading_value": 1.8,
+      "source": "出来高",
+      "material_text": "",
+      "material_url": "",
+      "material_all": ""
+    },
+    {
+      "code": "2294",
+      "name": "柿安本店",
+      "market": "プライム（内国株式）",
+      "close": 2664.0,
+      "change_pct": 1.14,
+      "market_cap": 255.0,
+      "ytd_perf": 1.95,
+      "year_start_price": 2613.1,
+      "intraday_vol": 1.33,
+      "vol_3d": 1.87,
+      "vol_5d": 3.26,
+      "vol_20d": 7.13,
+      "vol_30d": 7.03,
+      "vol_40d": 9.77,
+      "vol_50d": 9.74,
+      "vol_60d": 9.68,
+      "vol_80d": 9.27,
+      "vol_100d": 9.23,
+      "vol_120d": 10.72,
+      "vol_150d": 10.71,
+      "trading_value": 0.5,
       "source": "出来高",
       "material_text": "",
       "material_url": "",
@@ -34073,8 +34100,8 @@
       "vol_150d": 23.11,
       "trading_value": 84.7,
       "source": "出来高",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8058&b=n202612280741",
+      "material_text": "[ニュース] 三菱商事(株)【8058】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -38852,8 +38879,8 @@
       "vol_150d": 42.16,
       "trading_value": 120.6,
       "source": "売買代金",
-      "material_text": "[株探] 本日の注目個別銘柄：洋エンジ、小林製薬、セカリテなど",
-      "material_url": "https://kabutan.jp/stock/news?code=2914&b=n202612250963",
+      "material_text": "[ニュース] ＪＴ【2914】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -40148,8 +40175,8 @@
       "vol_150d": 33.02,
       "trading_value": 125.4,
       "source": "売買代金",
-      "material_text": "[株探] Ｔ＆Ｓ・Ｇ Research Memo（1）：2026年9月期は過去最高業績を更新。半導体特化子会社設立で成長継続へ",
-      "material_url": "https://kabutan.jp/stock/news?code=6501&b=n202612250697",
+      "material_text": "[ニュース] (株)日立製作所【6501】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -42227,8 +42254,8 @@
       "vol_150d": 41.41,
       "trading_value": 134.9,
       "source": "売買代金",
-      "material_text": "[株探] Ｔ＆Ｓ・Ｇ Research Memo（3）：半導体工場向けシステムに強みを持つ独立系ソフトウェア受託開発企業（2）",
-      "material_url": "https://kabutan.jp/stock/news?code=6758&b=n202612250699",
+      "material_text": "[ニュース] ソニーグループ(株)【6758】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -45467,8 +45494,8 @@
       "vol_150d": 34.15,
       "trading_value": 169.6,
       "source": "売買代金",
-      "material_text": "[株探] 橋本総業ＨＤ Research Memo（3）：取扱商品は管材のほか建材、電材、設備機器など幅広い",
-      "material_url": "https://kabutan.jp/stock/news?code=7203&b=n202612290118",
+      "material_text": "[ニュース] トヨタ自動車(株)【7203】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -47168,8 +47195,8 @@
       "vol_150d": 37.74,
       "trading_value": 89.6,
       "source": "出来高",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 238 銘柄　DC＝ 61 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=5401&b=n202612240892",
+      "material_text": "[ニュース] 日本製鉄(株)【5401】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -47330,8 +47357,8 @@
       "vol_150d": 31.64,
       "trading_value": 197.0,
       "source": "売買代金",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=9983&b=n202612280741",
+      "material_text": "[ニュース] (株)ファーストリテイリング【9983】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -49085,8 +49112,8 @@
       "vol_150d": 28.42,
       "trading_value": 80.6,
       "source": "出来高",
-      "material_text": "[株探] ＜みんかぶ・個人投資家の予想から＞＝「買い予想数上昇」４位にＮＴＴ",
-      "material_url": "https://kabutan.jp/stock/news?code=9432&b=n202612210613",
+      "material_text": "[ニュース] 日本電信電話(株)【9432】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53594,8 +53621,8 @@
       "vol_150d": null,
       "trading_value": 73.9,
       "source": "出来高",
-      "material_text": "[株探] 事業計画及び成長可能性に関する事項",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503561/",
+      "material_text": "[ニュース] ＨｉＪｏＪｏ Ｐａｒｔｎｅｒｓ(株)【657A】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53647,8 +53674,8 @@
       "pts_price": 684.0,
       "pts_change_pct": 17.12,
       "source": "PTS上昇",
-      "material_text": "[株探] ＜動意株・２９日＞（前引け）＝アズジェント、ウェリタス、ＥＤＰ",
-      "material_url": "https://kabutan.jp/stock/news?code=7794&b=n202612290446",
+      "material_text": "[ニュース] (株)イーディーピー【7794】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53671,8 +53698,8 @@
       "pts_price": 245.0,
       "pts_change_pct": 10.86,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=5240&b=n202612280741",
+      "material_text": "[ニュース] ｍｏｎｏＡＩ ｔｅｃｈｎｏｌｏｇｙ(株)【5240】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53683,8 +53710,8 @@
       "pts_price": 1266.0,
       "pts_change_pct": 10.66,
       "source": "PTS上昇",
-      "material_text": "[株探] ＜動意株・２８日＞（大引け）＝オキサイド、中村超硬、ＡＣＳＬなど",
-      "material_url": "https://kabutan.jp/stock/news?code=6232&b=n202612280731",
+      "material_text": "[ニュース] (株)ＡＣＳＬ【6232】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53695,8 +53722,8 @@
       "pts_price": 520.0,
       "pts_change_pct": 9.47,
       "source": "PTS上昇",
-      "material_text": "[株探] 新興市場銘柄ダイジェスト:rakumoが急騰、アイリッジがストップ高",
-      "material_url": "https://kabutan.jp/stock/news?code=3917&b=n202612280764",
+      "material_text": "[ニュース] アイリッジ(3917)、「増配」を発表し、配当利回りが6.0％に！ 初配(初めての配当)かつ特別配当も実施する2027年",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53707,8 +53734,8 @@
       "pts_price": 1000.0,
       "pts_change_pct": 8.46,
       "source": "PTS上昇",
-      "material_text": "[株探] ＜動意株・２９日＞（前引け）＝アズジェント、ウェリタス、ＥＤＰ",
-      "material_url": "https://kabutan.jp/stock/news?code=4288&b=n202612290446",
+      "material_text": "[ニュース] アズジェント（4288）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53719,8 +53746,8 @@
       "pts_price": 1683.0,
       "pts_change_pct": 7.71,
       "source": "PTS上昇",
-      "material_text": "[株探] アルバリンクについて、河田憲二氏は保有割合が減少したと報告 [変更報告書No.3]",
-      "material_url": "https://kabutan.jp/stock/news?code=5537&b=n202612280833",
+      "material_text": "[ニュース] (株)ＡｌｂａＬｉｎｋ【5537】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53731,8 +53758,8 @@
       "pts_price": 1710.0,
       "pts_change_pct": 6.81,
       "source": "PTS上昇",
-      "material_text": "[株探] ＤＣＭＨＤ---大幅続伸、オアシスマネジメントが大量保有で思惑買い",
-      "material_url": "https://kabutan.jp/stock/news?code=3050&b=n202612290389",
+      "material_text": "[ニュース] オアシス　マネジメント　カンパニー　リミテッド（Oasis Management Company Ltd.）がDCMホー",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53743,8 +53770,8 @@
       "pts_price": 52.1,
       "pts_change_pct": 6.33,
       "source": "PTS上昇",
-      "material_text": "[株探] ＷＨＤＣが後場急伸、音楽事業会社Ｈａｎａｂｅｅを子会社化",
-      "material_url": "https://kabutan.jp/stock/news?code=3823&b=n202612240834",
+      "material_text": "[ニュース] ＴＨＥ ＷＨＹ ＨＯＷ ＤＯ ＣＯＭＰＡＮＹ(株)【3823】：今の株価の理由は？値動きの背景をAIが解説 - Yaho",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53755,8 +53782,8 @@
       "pts_price": 4085.0,
       "pts_change_pct": 5.97,
       "source": "PTS上昇",
-      "material_text": "[株探] 名村造は大幅高、オアシスが大量保有",
-      "material_url": "https://kabutan.jp/stock/news?code=7014&b=n202612290291",
+      "material_text": "[ニュース] オアシス　マネジメント　カンパニー　リミテッド（Oasis Management Company Ltd.）が株式会社名",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53767,8 +53794,8 @@
       "pts_price": 139.0,
       "pts_change_pct": 5.3,
       "source": "PTS上昇",
-      "material_text": "[株探] メドレックスが急落、「Ｂｏｎｄｌｉｄｏ」の上市時期を２７年第１四半期に延期",
-      "material_url": "https://kabutan.jp/stock/news?code=4586&b=n202612280309",
+      "material_text": "[ニュース] (株)メドレックス | 4586.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53791,8 +53818,8 @@
       "pts_price": 630.0,
       "pts_change_pct": 5.0,
       "source": "PTS上昇",
-      "material_text": "[株探] 執行役員の異動について",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502922/",
+      "material_text": "[ニュース] 東邦亜鉛(株)【5707】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53803,8 +53830,8 @@
       "pts_price": 1165.0,
       "pts_change_pct": 4.77,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 14 銘柄　逆転＝ 148 銘柄　(11月20日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4274&b=n202611201134",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53815,8 +53842,8 @@
       "pts_price": 493.0,
       "pts_change_pct": 4.67,
       "source": "PTS上昇",
-      "material_text": "[株探] フジ日本 Research Memo（2）：伝統的な精糖からフードサイエンスへの転換を加速",
-      "material_url": "https://kabutan.jp/stock/news?code=2112&b=n202612220377",
+      "material_text": "[ニュース] 塩水港精糖（2112）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53827,8 +53854,8 @@
       "pts_price": 679.0,
       "pts_change_pct": 4.54,
       "source": "PTS上昇",
-      "material_text": "[株探] Notice of Group Organization Restructuring(Simplified absorp",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261222500506/",
+      "material_text": "[ニュース] 三菱製紙(株)【3864】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53839,8 +53866,8 @@
       "pts_price": 14.6,
       "pts_change_pct": 4.29,
       "source": "PTS上昇",
-      "material_text": "[株探] 資金の借入（リファイナンス）の返済状況に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503955/",
+      "material_text": "[ニュース] (株)ＲＥＶＯＬＵＴＩＯＮ【8894】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53851,8 +53878,8 @@
       "pts_price": 328.0,
       "pts_change_pct": 4.13,
       "source": "PTS上昇",
-      "material_text": "[株探] コーポレート・ガバナンスに関する報告書 2026/12/24",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261127588113/",
+      "material_text": "[ニュース] (株)クラウドワークス【3900】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53863,8 +53890,8 @@
       "pts_price": 1176.0,
       "pts_change_pct": 4.07,
       "source": "PTS上昇",
-      "material_text": "[株探] 「ドローン」が２０位、防衛関連株の立ち上がりで物色人気波及＜注目テーマ＞",
-      "material_url": "https://kabutan.jp/stock/news?code=5597&b=n202612220653",
+      "material_text": "[ニュース] ブルーイノベーション(株)【5597】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53875,8 +53902,8 @@
       "pts_price": 3360.0,
       "pts_change_pct": 4.02,
       "source": "PTS上昇",
-      "material_text": "[株探] 2027年２月期　11月度月次売上高前年比速報",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593010/",
+      "material_text": "[ニュース] マックスバリュ東海(株)【8198】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53887,8 +53914,8 @@
       "pts_price": 28.0,
       "pts_change_pct": 3.7,
       "source": "PTS上昇",
-      "material_text": "[株探] 第47回新株予約権（行使価額修正条項付）の大量行使に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502225/",
+      "material_text": "[ニュース] アンジェス(株)【4563】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53911,8 +53938,8 @@
       "pts_price": 1641.0,
       "pts_change_pct": 3.08,
       "source": "PTS上昇",
-      "material_text": "[株探] 地政学の要衝で高まる緊張感、政府予算報道で動意づく防衛株の現在地 ＜株探トップ特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=6208&b=n202612101192",
+      "material_text": "[ニュース] (株)石川製作所【6208】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53923,8 +53950,8 @@
       "pts_price": 680.0,
       "pts_change_pct": 3.03,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=5698&b=n202612280979",
+      "material_text": "[ニュース] (株)エンビプロ・ホールディングス【5698】：ニュース・最新情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53959,8 +53986,8 @@
       "pts_price": 295.0,
       "pts_change_pct": 2.79,
       "source": "PTS上昇",
-      "material_text": "[株探] Notice Concerning Designation by IPA as an Evaluation Body u",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503408/",
+      "material_text": "[ニュース] ASJ（2351）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53971,8 +53998,8 @@
       "pts_price": 1901.0,
       "pts_change_pct": 2.76,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 238 銘柄　DC＝ 61 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6203&b=n202612240892",
+      "material_text": "[ニュース] 豊和工業(株)【6203】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53983,8 +54010,8 @@
       "pts_price": 965.0,
       "pts_change_pct": 2.66,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝新章突入のサイバー防衛、耐量子が主役へ",
-      "material_url": "https://kabutan.jp/stock/news?code=3858&b=n202612211087",
+      "material_text": "[ニュース] (株)ユビキタス【3858】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -53995,8 +54022,8 @@
       "pts_price": 68.7,
       "pts_change_pct": 2.54,
       "source": "PTS上昇",
-      "material_text": "[株探] 連結子会社・株式会社ユニヴァ・ペイキャストが提供する「UnivaPay」における「MCPサーバー接続」対応開始に関するお",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503378/",
+      "material_text": "[ニュース] (株)ＵＮＩＶＡ・Ｏａｋホールディングス【3113】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54019,8 +54046,8 @@
       "pts_price": 8.2,
       "pts_change_pct": 2.5,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 177 銘柄　DC＝ 51 銘柄　(12月8日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8918&b=n202612080892",
+      "material_text": "[ニュース] ランド（8918）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54031,8 +54058,8 @@
       "pts_price": 42.0,
       "pts_change_pct": 2.44,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 58 銘柄　逆転＝ 36 銘柄　(12月9日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4883&b=n202612090853",
+      "material_text": "[ニュース] (株)モダリス【4883】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54043,8 +54070,8 @@
       "pts_price": 29.7,
       "pts_change_pct": 2.41,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6740&b=n202612280741",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54067,8 +54094,8 @@
       "pts_price": 5230.0,
       "pts_change_pct": 2.35,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝「逆三尊」は騙し絵か、勝ち筋の在処を探す",
-      "material_url": "https://kabutan.jp/stock/news?code=6946&b=n202612221246",
+      "material_text": "[ニュース] 日本アビオニクス(株)【6946】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54079,8 +54106,8 @@
       "pts_price": 13651.0,
       "pts_change_pct": 2.25,
       "source": "PTS上昇",
-      "material_text": "[株探] 東京精密---大幅反発、バリューアクトが大株主に浮上で",
-      "material_url": "https://kabutan.jp/stock/news?code=7729&b=n202612290386",
+      "material_text": "[ニュース] バリューアクト・キャピタル・マネジメント・エルピー(ValueAct Capital Management, L.P.)",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54103,8 +54130,8 @@
       "pts_price": 2325.0,
       "pts_change_pct": 2.18,
       "source": "PTS上昇",
-      "material_text": "[株探] Notice Regarding Conclusion of Sale and Purchase of Shares i",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503365/",
+      "material_text": "[ニュース] 日本郵政(株)【6178】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54115,8 +54142,8 @@
       "pts_price": 19.4,
       "pts_change_pct": 2.11,
       "source": "PTS上昇",
-      "material_text": "[株探] Notice Regarding Completion of Payment for the 3rd Unsecured",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502749/",
+      "material_text": "[ニュース] (株)マックハウス【7603】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54139,8 +54166,8 @@
       "pts_price": 3455.5,
       "pts_change_pct": 2.08,
       "source": "PTS上昇",
-      "material_text": "[株探] ＜動意株・２８日＞（前引け）＝サイバトラス、ヤーマン、ニチレイ",
-      "material_url": "https://kabutan.jp/stock/news?code=4498&b=n202612280421",
+      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54151,8 +54178,8 @@
       "pts_price": 4425.0,
       "pts_change_pct": 2.08,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=9984&b=n202612280979",
+      "material_text": "[ニュース] ソフトバンクＧ－マイナス転換 オープンＡＩの売上高成長が鈍化と伝わる(トレーダーズ・ウェブ) - Yahoo!ファイナン",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54163,8 +54190,8 @@
       "pts_price": 37990.0,
       "pts_change_pct": 2.07,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6920&b=n202612280743",
+      "material_text": "[ニュース] レーザーテック(株)【6920】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54175,8 +54202,8 @@
       "pts_price": 50.0,
       "pts_change_pct": 2.04,
       "source": "PTS上昇",
-      "material_text": "[株探] （開示事項の変更）改善計画・状況報告書の開示延期に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503922/",
+      "material_text": "[ニュース] (株)ウェルディッシュ【2901】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54187,8 +54214,8 @@
       "pts_price": 2425.0,
       "pts_change_pct": 2.03,
       "source": "PTS上昇",
-      "material_text": "[株探] 商船三井など海運株が堅調、米キューバ攻撃による地政学リスク高まり市況巡る思惑",
-      "material_url": "https://kabutan.jp/stock/news?code=9104&b=n202612290326",
+      "material_text": "[ニュース] (株)商船三井【9104】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54199,8 +54226,8 @@
       "pts_price": 51.0,
       "pts_change_pct": 2.0,
       "source": "PTS上昇",
-      "material_text": "[株探] 窪田製薬ＨＤについて、窪田良氏は保有割合が減少したと報告 [変更報告書No.6]",
-      "material_url": "https://kabutan.jp/stock/news?code=4596&b=n202612210340",
+      "material_text": "[ニュース] 窪田製薬ホールディングス(株)【4596】：適時開示情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54223,8 +54250,8 @@
       "pts_price": 104.0,
       "pts_change_pct": 1.96,
       "source": "PTS上昇",
-      "material_text": "[株探] 持株会社体制への移行完了及び移行後の役員・執行役員体制に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261201/140120261201590074/",
+      "material_text": "[ニュース] 日本エンタープライズグループ(株)【4829】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54235,8 +54262,8 @@
       "pts_price": 2945.0,
       "pts_change_pct": 1.94,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=5724&b=n202612280979",
+      "material_text": "[ニュース] (株)アサカ理研【5724】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54247,8 +54274,8 @@
       "pts_price": 43.8,
       "pts_change_pct": 1.86,
       "source": "PTS上昇",
-      "material_text": "[株探] 新興市場銘柄ダイジェスト:ZUUがストップ高、サイバートラストが大幅反落",
-      "material_url": "https://kabutan.jp/stock/news?code=2586&b=n202612230926",
+      "material_text": "[ニュース] (株)フルッタフルッタ【2586】：適時開示情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54259,8 +54286,8 @@
       "pts_price": 470.0,
       "pts_change_pct": 1.73,
       "source": "PTS上昇",
-      "material_text": "[株探] 2027年3月期　第２四半期（中間期）決算短信〔日本基準〕（連結）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261112/140120261112575825/",
+      "material_text": "[ニュース] 中外鉱業(株)【1491】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54271,8 +54298,8 @@
       "pts_price": 89.5,
       "pts_change_pct": 1.7,
       "source": "PTS上昇",
-      "material_text": "[株探] 日本通信、FPoSのIoT/M2M機器向け電子認証局が認定取得 ―エコーネットコンソーシアムの新たな機器認証制度に対応 ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596996/",
+      "material_text": "[ニュース] 日本通信(株)【9424】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54283,8 +54310,8 @@
       "pts_price": 24.4,
       "pts_change_pct": 1.67,
       "source": "PTS上昇",
-      "material_text": "[株探] ＲＩＳＥ、上期経常が赤字転落で着地・7-9月期は95％減益",
-      "material_url": "https://kabutan.jp/stock/news?code=8836&b=k202611130274",
+      "material_text": "[ニュース] (株)ＲＩＳＥ【8836】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54295,8 +54322,8 @@
       "pts_price": 69.1,
       "pts_change_pct": 1.62,
       "source": "PTS上昇",
-      "material_text": "[株探] 非上場の親会社等の決算に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261221/140120261221500179/",
+      "material_text": "[ニュース] アビックス(株)【7836】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54307,8 +54334,8 @@
       "pts_price": 65.0,
       "pts_change_pct": 1.56,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 101 銘柄　下抜け＝ 108 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8105&b=n202612250911",
+      "material_text": "[ニュース] Ｂｉｔｃｏｉｎ Ｊａｐａｎ(株)【8105】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54319,8 +54346,8 @@
       "pts_price": 2629.0,
       "pts_change_pct": 1.54,
       "source": "PTS上昇",
-      "material_text": "[株探] ニフコがマドを開け中段上放れへ、オアシスが新たに５％保有し企業価値向上への思惑",
-      "material_url": "https://kabutan.jp/stock/news?code=7988&b=n202612290255",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54331,8 +54358,8 @@
       "pts_price": 5520.0,
       "pts_change_pct": 1.47,
       "source": "PTS上昇",
-      "material_text": "[株探] インテグループ、東京計器◆今日のフィスコ注目銘柄◆",
-      "material_url": "https://kabutan.jp/stock/news?code=7721&b=n202612290180",
+      "material_text": "[ニュース] 東京計器(株)【7721】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54343,8 +54370,8 @@
       "pts_price": 1482.0,
       "pts_change_pct": 1.44,
       "source": "PTS上昇",
-      "material_text": "[株探] 五里霧中の27年相場で安心感抜群、「好業績＆累進配当」有望株に刮目 ＜株探トップ特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=1433&b=n202612260102",
+      "material_text": "[ニュース] ベステラ(株)【1433】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54355,8 +54382,8 @@
       "pts_price": 67200.0,
       "pts_change_pct": 1.43,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 181 銘柄　DC＝ 79 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=1458&b=n202612210895",
+      "material_text": "[ニュース] マイクロンのフェアバリュー68%上昇、1458ドルに――アナリストらAI主導のマージン拡大を追い風に強気評価 - Big",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54367,8 +54394,8 @@
       "pts_price": 42.6,
       "pts_change_pct": 1.43,
       "source": "PTS上昇",
-      "material_text": "[株探] ブライトパスについて、フィリップ・キャピタル証券は保有割合が減少したと報告 [変更報告書No.1]",
-      "material_url": "https://kabutan.jp/stock/news?code=4594&b=n202612181145",
+      "material_text": "[ニュース] フィリップ・キャピタル証券株式会社がブライトパス・バイオ＜4594＞株式の変更報告書を提出（保有減少） - ｄメニューニ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54391,8 +54418,8 @@
       "pts_price": 143.0,
       "pts_change_pct": 1.42,
       "source": "PTS上昇",
-      "material_text": "[株探] ストック・オプション（新株予約権）の取得・消却に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261218/140120261218599306/",
+      "material_text": "[ニュース] ニューラルグループ（4056）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54415,8 +54442,8 @@
       "pts_price": 83.1,
       "pts_change_pct": 1.34,
       "source": "PTS上昇",
-      "material_text": "[株探] （開示事項の経過）連結子会社の破産手続開始の申立ての時期の変更に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261218/140120261113578981/",
+      "material_text": "[ニュース] (株)モンスターラボ【5255】：株つぶやき - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54427,8 +54454,8 @@
       "pts_price": 60.8,
       "pts_change_pct": 1.33,
       "source": "PTS上昇",
-      "material_text": "[株探] 有償ストックオプション（第11回新株予約権）の発行に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224503024/",
+      "material_text": "[ニュース] (株)ｆａｎｔａｓｉｓｔａ【1783】：適時開示情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54439,8 +54466,8 @@
       "pts_price": 998.0,
       "pts_change_pct": 1.32,
       "source": "PTS上昇",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 サンリツ、サイバトラス、アサカ理研 (12月21日～25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=7375&b=n202612260053",
+      "material_text": "[ニュース] (株)リファインバースグループ【7375】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54451,8 +54478,8 @@
       "pts_price": 3487.0,
       "pts_change_pct": 1.31,
       "source": "PTS上昇",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7011&b=n202612290250",
+      "material_text": "[ニュース] 三菱重工業(株)【7011】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54463,8 +54490,8 @@
       "pts_price": 1996.0,
       "pts_change_pct": 1.29,
       "source": "PTS上昇",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7012&b=n202612290250",
+      "material_text": "[ニュース] 川崎重工業(株)【7012】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54475,8 +54502,8 @@
       "pts_price": 242.0,
       "pts_change_pct": 1.26,
       "source": "PTS上昇",
-      "material_text": "[株探] ＡＣＣＥＳＳについて、SBI証券は保有割合が5％未満に減少したと報告 [変更報告書No.6]",
-      "material_url": "https://kabutan.jp/stock/news?code=4813&b=n202612221133",
+      "material_text": "[ニュース] (株)ＡＣＣＥＳＳ【4813】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54487,8 +54514,8 @@
       "pts_price": 2305.5,
       "pts_change_pct": 1.16,
       "source": "PTS上昇",
-      "material_text": "[株探] Notice Concerning Dissolution and Liquidation of the Company",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596955/",
+      "material_text": "[ニュース] 大平洋金属(株)【5541】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54499,8 +54526,8 @@
       "pts_price": 605.7,
       "pts_change_pct": 1.15,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 181 銘柄　DC＝ 79 銘柄　(12月21日)",
-      "material_url": "https://kabutan.jp/stock/news?code=1579&b=n202612210895",
+      "material_text": "[ニュース] 日経平均ブル2倍上場投信【1579】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54511,8 +54538,8 @@
       "pts_price": 1590.0,
       "pts_change_pct": 1.14,
       "source": "PTS上昇",
-      "material_text": "[株探] T.RAD Secures a New Production Site in Kyushu",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261223502142/",
+      "material_text": "[ニュース] (株)ティラド【7236】：配当情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54523,8 +54550,8 @@
       "pts_price": 2758.0,
       "pts_change_pct": 1.14,
       "source": "PTS上昇",
-      "material_text": "[株探] 三菱重など防衛関連株が上値指向、トランプ米政権のキューバ攻撃で新たな地政学リスクを意識",
-      "material_url": "https://kabutan.jp/stock/news?code=7013&b=n202612290250",
+      "material_text": "[ニュース] (株)ＩＨＩ【7013】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54535,8 +54562,8 @@
       "pts_price": 569.0,
       "pts_change_pct": 1.07,
       "source": "PTS上昇",
-      "material_text": "[株探] 第22回新株予約権（行使価額修正条項付）に係る行使停止指定期間延長の通知に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261222/140120261221500238/",
+      "material_text": "[ニュース] (株)キャンバス【4575】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54547,8 +54574,8 @@
       "pts_price": 8072.0,
       "pts_change_pct": 1.06,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 238 銘柄　DC＝ 61 銘柄　(12月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8035&b=n202612240892",
+      "material_text": "[ニュース] 〔東京株式〕上げ幅拡大＝半導体関連株の一角を中心に上昇（29日前場中盤）（時事通信） - Yahoo!ニュース",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54559,8 +54586,8 @@
       "pts_price": 238.5,
       "pts_change_pct": 1.06,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 101 銘柄　逆転＝ 28 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3624&b=n202612250910",
+      "material_text": "[ニュース] アクセルマーク(株)【3624】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54571,8 +54598,8 @@
       "pts_price": 100.0,
       "pts_change_pct": 1.01,
       "source": "PTS上昇",
-      "material_text": "[株探] 取締役の辞任に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261116/140120261110570438/",
+      "material_text": "[ニュース] セーラー万年筆（7992）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LI",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54583,8 +54610,8 @@
       "pts_price": 2520.0,
       "pts_change_pct": 1.0,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝レアアース関連にホットマネー回帰、個別材料株相場と共鳴へ",
-      "material_url": "https://kabutan.jp/stock/news?code=6330&b=n202612280979",
+      "material_text": "[ニュース] 東洋エンジニアリング(株)【6330】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54607,8 +54634,8 @@
       "pts_price": 1397.0,
       "pts_change_pct": 0.94,
       "source": "PTS上昇",
-      "material_text": "[株探] イボキン、1-9月期(3Q累計)経常が18％増益で着地・7-9月期は55％減益",
-      "material_url": "https://kabutan.jp/stock/news?code=5699&b=k202611130204",
+      "material_text": "[ニュース] (株)イボキン【5699】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54619,8 +54646,8 @@
       "pts_price": 88.8,
       "pts_change_pct": 0.91,
       "source": "PTS上昇",
-      "material_text": "[株探] 明日の株式相場に向けて＝評価変貌の自動車株に部品株は追従できるか",
-      "material_url": "https://kabutan.jp/stock/news?code=7238&b=n202612231109",
+      "material_text": "[ニュース] 曙ブレーキ工業(株)【7238】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54631,8 +54658,8 @@
       "pts_price": 453.0,
       "pts_change_pct": 0.89,
       "source": "PTS上昇",
-      "material_text": "[株探] （開示事項の経過）投資有価証券売却益（特別利益）の計上に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225504051/",
+      "material_text": "[ニュース] 阿波製紙（3896）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54643,8 +54670,8 @@
       "pts_price": 3400.0,
       "pts_change_pct": 0.89,
       "source": "PTS上昇",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 173 銘柄　DC＝ 38 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3762&b=n202612250915",
+      "material_text": "[ニュース] テクマトリックス(株)【3762】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54667,8 +54694,8 @@
       "pts_price": 1745.2,
       "pts_change_pct": -22.26,
       "source": "PTS下落",
-      "material_text": "[株探] 自己株式立会外買付取引（ＴｏＳＴＮｅＴ－３）による自己株式の取得結果及び取得終了に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261223501296/",
+      "material_text": "[ニュース] 天龍製鋸(株)【5945】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54679,8 +54706,8 @@
       "pts_price": 2110.1,
       "pts_change_pct": -19.15,
       "source": "PTS下落",
-      "material_text": "[株探] 中西製について、中西一真氏は保有割合が増加したと報告 [変更報告書No.7]",
-      "material_url": "https://kabutan.jp/stock/news?code=5941&b=n202612031066",
+      "material_text": "[ニュース] (株)中西製作所【5941】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54691,8 +54718,8 @@
       "pts_price": 434.2,
       "pts_change_pct": -18.69,
       "source": "PTS下落",
-      "material_text": "[株探] フォーバル Research Memo（1）：2027年3月期中間期は経営支援が堅調、中間期過去最高売上高を更新",
-      "material_url": "https://kabutan.jp/stock/news?code=9445&b=n202612240542",
+      "material_text": "[ニュース] フォーバルテレコム（9445）｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54703,8 +54730,8 @@
       "pts_price": 3350.5,
       "pts_change_pct": -15.6,
       "source": "PTS下落",
-      "material_text": "[株探] オンコリスがＳ安ウリ気配、テロメライシン「２６年中の契約締結に至らない見込み」と開示",
-      "material_url": "https://kabutan.jp/stock/news?code=4588&b=n202612280640",
+      "material_text": "[ニュース] 前日に「売られた株！」総ザライ ―本日への影響は？―(株探ニュース) - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54727,8 +54754,8 @@
       "pts_price": 683.0,
       "pts_change_pct": -12.77,
       "source": "PTS下落",
-      "material_text": "[株探] Matters Concerning Controlling Shareholder, etc.",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261130/140120261130588630/",
+      "material_text": "[ニュース] (株)ヒト・コミュニケーションズ・ホールディングス【4433】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54739,8 +54766,8 @@
       "pts_price": 378.0,
       "pts_change_pct": -12.5,
       "source": "PTS下落",
-      "material_text": "[株探] 人事異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261215596916/",
+      "material_text": "[ニュース] (株)ハイパー【3054】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54751,8 +54778,8 @@
       "pts_price": 1280.0,
       "pts_change_pct": -12.33,
       "source": "PTS下落",
-      "material_text": "[株探] FCE---コーチ・エィとOEM契約、AIコーチング「FCE AI Coaching」を提供開始",
-      "material_url": "https://kabutan.jp/stock/news?code=9339&b=n202611110459",
+      "material_text": "[ニュース] コーチ・エィ（9339）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54775,8 +54802,8 @@
       "pts_price": 1100.0,
       "pts_change_pct": -11.36,
       "source": "PTS下落",
-      "material_text": "[株探] 富士山ＭＳについて、ＡＢＥＪＡは保有割合が増加したと報告 [変更報告書No.1]",
-      "material_url": "https://kabutan.jp/stock/news?code=3138&b=n202612250604",
+      "material_text": "[ニュース] (株)富士山マガジンサービス【3138】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54787,8 +54814,8 @@
       "pts_price": 921.0,
       "pts_change_pct": -11.01,
       "source": "PTS下落",
-      "material_text": "[株探] ピクスタ：日本最大級の素材マーケットプレイスから撮影・AIアニメへ領域拡大、記念配当込みで利回り5.8％超え",
-      "material_url": "https://kabutan.jp/stock/news?code=3416&b=n202612251241",
+      "material_text": "[ニュース] ピクスタ(株)【3416】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54811,8 +54838,8 @@
       "pts_price": 524.1,
       "pts_change_pct": -10.87,
       "source": "PTS下落",
-      "material_text": "[株探] 株主優待制度の継続に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225504123/",
+      "material_text": "[ニュース] ピアラ（7044）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54823,8 +54850,8 @@
       "pts_price": 715.0,
       "pts_change_pct": -10.85,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 136 銘柄　逆転＝ 26 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6072&b=n202612280740",
+      "material_text": "[ニュース] (株)ＥＲＴＨ Ｇｒｏｕｐ【6072】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54835,8 +54862,8 @@
       "pts_price": 990.1,
       "pts_change_pct": -9.99,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【株主優待】情報 (25日 発表分)",
-      "material_url": "https://kabutan.jp/stock/news?code=3135&b=n202612251332",
+      "material_text": "[ニュース] マーケットエンタ（3135）月次リユース売上高（速報） - 四季報オンライン",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54847,8 +54874,8 @@
       "pts_price": 511.0,
       "pts_change_pct": -9.07,
       "source": "PTS下落",
-      "material_text": "[株探] ギックスはＳ安ウリ気配、今期配当予想を未定に",
-      "material_url": "https://kabutan.jp/stock/news?code=9219&b=n202612250398",
+      "material_text": "[ニュース] ギックス（9219）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54859,8 +54886,8 @@
       "pts_price": 732.0,
       "pts_change_pct": -9.07,
       "source": "PTS下落",
-      "material_text": "[株探] ＭＨＴについて、刀禰真之介氏は保有割合が減少したと報告 [変更報告書No.6]",
-      "material_url": "https://kabutan.jp/stock/news?code=9218&b=n202612280918",
+      "material_text": "[ニュース] 刀禰 真之介とSTONE株式会社が株式会社メンタルヘルステクノロジーズ＜9218＞株式の変更報告書を提出 - ｄメニュー",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54871,8 +54898,8 @@
       "pts_price": 1665.0,
       "pts_change_pct": -9.02,
       "source": "PTS下落",
-      "material_text": "[株探] （開示事項の変更）第一防災株式会社の株式の取得（子会社化）に係る取得価額および譲渡実行予定日、ならびに借入条件等の変更に",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503813/",
+      "material_text": "[ニュース] ベイシス[4068]：（開示事項の変更）第一防災株式会社の株式の取得（子会社化）に係る取得価額および譲渡実行予定日、なら",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54883,8 +54910,8 @@
       "pts_price": 1928.0,
       "pts_change_pct": -8.71,
       "source": "PTS下落",
-      "material_text": "[株探] 中越パルプ工業：NEUTRAL継続【今村証券アナリストレポート】",
-      "material_url": "https://kabutan.jp/stock/news?code=3877&b=n202612041016",
+      "material_text": "[ニュース] 中越パルプ工業(株)【3877】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54895,8 +54922,8 @@
       "pts_price": 956.0,
       "pts_change_pct": -8.69,
       "source": "PTS下落",
-      "material_text": "[株探] 来週の買い需要：すかいらーくなど",
-      "material_url": "https://kabutan.jp/stock/news?code=3082&b=n202612251320",
+      "material_text": "[ニュース] (株)きちりホールディングス【3082】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54907,8 +54934,8 @@
       "pts_price": 1852.0,
       "pts_change_pct": -8.32,
       "source": "PTS下落",
-      "material_text": "[株探] オーケストラなど１２月期決算銘柄が安い、権利落ちで処分売り",
-      "material_url": "https://kabutan.jp/stock/news?code=4746&b=n202612290346",
+      "material_text": "[ニュース] (株)東計電算【4746】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54919,8 +54946,8 @@
       "pts_price": 1110.0,
       "pts_change_pct": -7.96,
       "source": "PTS下落",
-      "material_text": "[株探] セイファートについて、ダイナミックソリューショングループは保有割合が減少したと報告 [変更報告書No.1]",
-      "material_url": "https://kabutan.jp/stock/news?code=9213&b=n202612280892",
+      "material_text": "[ニュース] ダイナミックソリューショングループ株式会社が株式会社セイファート＜9213＞株式の変更報告書を提出（保有減少） - ｄメ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54943,8 +54970,8 @@
       "pts_price": 960.0,
       "pts_change_pct": -7.69,
       "source": "PTS下落",
-      "material_text": "[株探] 2026年12月期月次概況（11月度速報）のお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261203/140120261203591179/",
+      "material_text": "[ニュース] ＧＬＣ ＧＲＯＵＰ(株)【2970】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54955,8 +54982,8 @@
       "pts_price": 860.0,
       "pts_change_pct": -7.63,
       "source": "PTS下落",
-      "material_text": "[株探] Ｇ－ＦＡＣがしっかり、自社株３０万株を消却へ",
-      "material_url": "https://kabutan.jp/stock/news?code=3474&b=n202612150667",
+      "material_text": "[ニュース] Ｇ－ＦＡＣＴＯＲＹ(株)【3474】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54967,8 +54994,8 @@
       "pts_price": 550.3,
       "pts_change_pct": -7.51,
       "source": "PTS下落",
-      "material_text": "[株探] オーケストラなど１２月期決算銘柄が安い、権利落ちで処分売り",
-      "material_url": "https://kabutan.jp/stock/news?code=4053&b=n202612290346",
+      "material_text": "[ニュース] (株)Ｓｕｎ Ａｓｔｅｒｉｓｋ【4053】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54979,8 +55006,8 @@
       "pts_price": 2020.0,
       "pts_change_pct": -7.51,
       "source": "PTS下落",
-      "material_text": "[株探] 【和島英樹のマーケット・フォーキャスト】─ディフェンシブ関連を軸に、底入れ模索の展開か",
-      "material_url": "https://kabutan.jp/stock/news?code=2594&b=n202611290050",
+      "material_text": "[ニュース] キーコーヒー(株)【2594】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -54991,8 +55018,8 @@
       "pts_price": 3350.5,
       "pts_change_pct": -7.44,
       "source": "PTS下落",
-      "material_text": "[株探] 2026年11月度　月次概況（速報）に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261211595593/",
+      "material_text": "[ニュース] 重防食コーティング市場分析情報2026：7185百万米ドル規模と年平均成長率5.3%を予測 - アットプレス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55003,8 +55030,8 @@
       "pts_price": 255.0,
       "pts_change_pct": -7.27,
       "source": "PTS下落",
-      "material_text": "[株探] ナイルは反落、２６年１２月期業績予想を下方修正",
-      "material_url": "https://kabutan.jp/stock/news?code=5618&b=n202612250696",
+      "material_text": "[ニュース] ナイル（5618）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55015,8 +55042,8 @@
       "pts_price": 650.0,
       "pts_change_pct": -7.01,
       "source": "PTS下落",
-      "material_text": "[株探] 人事異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261215/140120261126586625/",
+      "material_text": "[ニュース] 第一屋製パン(株)【2215】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55027,8 +55054,8 @@
       "pts_price": 1417.0,
       "pts_change_pct": -6.71,
       "source": "PTS下落",
-      "material_text": "[株探] 組織変更及び人事異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261217/140120261217598410/",
+      "material_text": "[ニュース] (株)ユニカフェ【2597】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55039,8 +55066,8 @@
       "pts_price": 740.0,
       "pts_change_pct": -6.68,
       "source": "PTS下落",
-      "material_text": "[株探] （開示事項の経過）ピジョンハーツ株式会社の株式取得（子会社化） の実行日確定に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502812/",
+      "material_text": "[ニュース] テノ．ホールディングス[7037]：（開示事項の経過）ピジョンハーツ株式会社の株式取得（子会社化） の実行日確定に関する",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55051,8 +55078,8 @@
       "pts_price": 1345.0,
       "pts_change_pct": -6.66,
       "source": "PTS下落",
-      "material_text": "[株探] 船場---3Qは増収、受注残高は過去最高の120.12億円",
-      "material_url": "https://kabutan.jp/stock/news?code=6540&b=n202611171189",
+      "material_text": "[ニュース] (株)船場【6540】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55063,8 +55090,8 @@
       "pts_price": 1930.0,
       "pts_change_pct": -6.63,
       "source": "PTS下落",
-      "material_text": "[株探] 当社サービスへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261214/140120261214596253/",
+      "material_text": "[ニュース] リベロ[9245]：株式会社リベロ（証券コード9245）に対する開買付けに準ずる行為として政令で定める買集め行為に関する",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55075,8 +55102,8 @@
       "pts_price": 80500.0,
       "pts_change_pct": -6.5,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 173 銘柄　DC＝ 38 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8985&b=n202612250915",
+      "material_text": "[ニュース] ジャパン・ホテル・リート投資法人【8985】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55087,8 +55114,8 @@
       "pts_price": 907.0,
       "pts_change_pct": -6.49,
       "source": "PTS下落",
-      "material_text": "[株探] 2026年12月期第３四半期　決算短信〔日本基準〕(連結)",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112575293/",
+      "material_text": "[ニュース] 〔台湾株式〕3日ぶり反発＝2．06％高の3万8040．02（24日）(時事通信) - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55099,8 +55126,8 @@
       "pts_price": 511.0,
       "pts_change_pct": -6.24,
       "source": "PTS下落",
-      "material_text": "[株探] より多くの方へ「つけたて」つづく心地よさを。酸素透過率が高い『シンシアワンデー S 遠近両用』製作範囲拡大",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261203/140120261202590718/",
+      "material_text": "[ニュース] シンシア（7782）の株主優待｜国内株式 - SBI証券",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55111,8 +55138,8 @@
       "pts_price": 1240.0,
       "pts_change_pct": -6.13,
       "source": "PTS下落",
-      "material_text": "[株探] オーケストラなど１２月期決算銘柄が安い、権利落ちで処分売り",
-      "material_url": "https://kabutan.jp/stock/news?code=3452&b=n202612290346",
+      "material_text": "[ニュース] ビーロット[3452]の株価・株主優待など。 - 日本経済新聞",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55123,8 +55150,8 @@
       "pts_price": 1877.0,
       "pts_change_pct": -5.96,
       "source": "PTS下落",
-      "material_text": "[株探] 人事異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261127/140120261127587773/",
+      "material_text": "[ニュース] 佐藤食品工業(株)【2814】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55135,8 +55162,8 @@
       "pts_price": 2620.0,
       "pts_change_pct": -5.92,
       "source": "PTS下落",
-      "material_text": "[株探] 法定事前開示書類（株式移転）（GMO AIコマースホールディングス株式会社）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261222501115/",
+      "material_text": "[ニュース] (株)ｐａｐｅｒｂｏｙ＆ｃｏ．【3633】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!フ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55147,8 +55174,8 @@
       "pts_price": 590.0,
       "pts_change_pct": -5.75,
       "source": "PTS下落",
-      "material_text": "[株探] [Summary] Financial Results for the Nine Months Ended Septem",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261113/140120261113577972/",
+      "material_text": "[ニュース] 第一化成(株)【4235】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55159,8 +55186,8 @@
       "pts_price": 550.0,
       "pts_change_pct": -5.66,
       "source": "PTS下落",
-      "material_text": "[株探] 熊本大学情報融合学環の第１期生を対象に、実践的なマーケティング講義を実施～経営者の視点とＡＩを活用した演習を通じ、地域を",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503488/",
+      "material_text": "[ニュース] (株)Ｌｉｂ Ｗｏｒｋ【1431】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55171,8 +55198,8 @@
       "pts_price": 167.0,
       "pts_change_pct": -5.65,
       "source": "PTS下落",
-      "material_text": "[株探] アトラＧが続伸、投資有価証券売却益計上で２６年１２月期最終利益予想を上方修正",
-      "material_url": "https://kabutan.jp/stock/news?code=6029&b=n202612250354",
+      "material_text": "[ニュース] アトラグループ(株)【6029】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55183,8 +55210,8 @@
       "pts_price": 2572.0,
       "pts_change_pct": -5.65,
       "source": "PTS下落",
-      "material_text": "[株探] ＯＡＴアグリについて、光通信(株)は保有割合が増加したと報告 [変更報告書No.7]",
-      "material_url": "https://kabutan.jp/stock/news?code=4979&b=n202612160946",
+      "material_text": "[ニュース] OATアグリオ（4979）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LI",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55195,8 +55222,8 @@
       "pts_price": 1278.0,
       "pts_change_pct": -5.47,
       "source": "PTS下落",
-      "material_text": "[株探] 小田原機器：バス運賃箱で国内シェア約4割、配当+優待利回り4%台半ば",
-      "material_url": "https://kabutan.jp/stock/news?code=7314&b=n202612251249",
+      "material_text": "[ニュース] (株)小田原機器【7314】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55219,8 +55246,8 @@
       "pts_price": 1795.0,
       "pts_change_pct": -5.43,
       "source": "PTS下落",
-      "material_text": "[株探] 木徳神糧が続伸、立会外での自社株買い実施",
-      "material_url": "https://kabutan.jp/stock/news?code=2700&b=n202612210302",
+      "material_text": "[ニュース] ＊Ｊマテリアル－MSMUFGが投資判断を「Over」継続、目標株価2700円→2300円 - TradingView",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55231,8 +55258,8 @@
       "pts_price": 136.2,
       "pts_change_pct": -5.42,
       "source": "PTS下落",
-      "material_text": "[株探] 2026年12月期 第３四半期決算短信〔日本基準〕（連結）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261113/140120261112576598/",
+      "material_text": "[ニュース] ラオックスホールディングス(株)【8202】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55243,8 +55270,8 @@
       "pts_price": 1155.0,
       "pts_change_pct": -5.41,
       "source": "PTS下落",
-      "material_text": "[株探] オーケストラなど１２月期決算銘柄が安い、権利落ちで処分売り",
-      "material_url": "https://kabutan.jp/stock/news?code=3964&b=n202612290346",
+      "material_text": "[ニュース] (株)オークネット【3964】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55255,8 +55282,8 @@
       "pts_price": 969.7,
       "pts_change_pct": -5.4,
       "source": "PTS下落",
-      "material_text": "[株探] ★本日の【サプライズ決算】続報 (11月10日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8996&b=n202611101344",
+      "material_text": "[ニュース] (株)ハウスフリーダム【8996】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55267,8 +55294,8 @@
       "pts_price": 2850.0,
       "pts_change_pct": -5.32,
       "source": "PTS下落",
-      "material_text": "[株探] オーケストラなど１２月期決算銘柄が安い、権利落ちで処分売り",
-      "material_url": "https://kabutan.jp/stock/news?code=7128&b=n202612290346",
+      "material_text": "[ニュース] ユニソルホールディングス(株)【7128】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55279,8 +55306,8 @@
       "pts_price": 1001.0,
       "pts_change_pct": -5.21,
       "source": "PTS下落",
-      "material_text": "[株探] 株主優待制度の詳細決定に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503684/",
+      "material_text": "[ニュース] ロココ（5868）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55291,8 +55318,8 @@
       "pts_price": 730.0,
       "pts_change_pct": -5.19,
       "source": "PTS下落",
-      "material_text": "[株探] 上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=4245&b=n202612270050",
+      "material_text": "[ニュース] ダイキアクシス[4245]の株価・株主優待など。 - 日本経済新聞",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55303,8 +55330,8 @@
       "pts_price": 53.1,
       "pts_change_pct": -5.18,
       "source": "PTS下落",
-      "material_text": "[株探] 補助金交付に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261223501703/",
+      "material_text": "[ニュース] (株)ＳＡＮＫＯ ＭＡＲＫＥＴＩＮＧ ＦＯＯＤＳ【2762】：株価チャート - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55315,8 +55342,8 @@
       "pts_price": 718.0,
       "pts_change_pct": -5.15,
       "source": "PTS下落",
-      "material_text": "[株探] 2026年12月期 第３四半期決算短信〔日本基準〕（連結）",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261110/140120261005546141/",
+      "material_text": "[ニュース] 山田再生系債権回収総合事務所（4351）の株主優待｜国内株式 - SBI証券",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55327,8 +55354,8 @@
       "pts_price": 3240.0,
       "pts_change_pct": -5.12,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 101 銘柄　下抜け＝ 108 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6929&b=n202612250911",
+      "material_text": "[ニュース] 日本セラミック(株)【6929】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55339,8 +55366,8 @@
       "pts_price": 112.0,
       "pts_change_pct": -5.08,
       "source": "PTS下落",
-      "material_text": "[株探] ★本日の【サプライズ決算】続報 (11月13日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3936&b=n202611131394",
+      "material_text": "[ニュース] (株)グローバルウェイ【3936】：板気配 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55351,8 +55378,8 @@
       "pts_price": 787.9,
       "pts_change_pct": -5.07,
       "source": "PTS下落",
-      "material_text": "[株探] 資本業務提携に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503867/",
+      "material_text": "[ニュース] マーキュリアホールディングス[7347]：ONIGO株式会社への出資に関するお知らせ マーキュリア・サプライチェーン投資",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55363,8 +55390,8 @@
       "pts_price": 1903.0,
       "pts_change_pct": -5.04,
       "source": "PTS下落",
-      "material_text": "[株探] 日興アイ・アール「2026年度 全上場企業ホームページ充実度ランキング」にて最高評価の「総合部門 最優秀サイト」に初選出",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261224503159/",
+      "material_text": "[ニュース] グローバル・リンク・マネジメント（3486）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュー",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55375,8 +55402,8 @@
       "pts_price": 293.0,
       "pts_change_pct": -4.87,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 87 銘柄　売り＝ 52 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=7034&b=n202612280743",
+      "material_text": "[ニュース] プロレド・パートナーズ（7034）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55387,8 +55414,8 @@
       "pts_price": 1449.0,
       "pts_change_pct": -4.86,
       "source": "PTS下落",
-      "material_text": "[株探] 上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=3695&b=n202612270050",
+      "material_text": "[ニュース] GMOプロダクトプラットフォーム（3695）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュー",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55399,8 +55426,8 @@
       "pts_price": 1083.8,
       "pts_change_pct": -4.85,
       "source": "PTS下落",
-      "material_text": "[株探] 当社連結子会社の役員の異動に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261223501566/",
+      "material_text": "[ニュース] ＳＯＬＩＺＥ Ｈｏｌｄｉｎｇｓ(株)【5871】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55411,8 +55438,8 @@
       "pts_price": 3195.0,
       "pts_change_pct": -4.77,
       "source": "PTS下落",
-      "material_text": "[株探] 上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=6915&b=n202612270050",
+      "material_text": "[ニュース] 千代田インテグレ(株)【6915】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55423,8 +55450,8 @@
       "pts_price": 183.0,
       "pts_change_pct": -4.69,
       "source": "PTS下落",
-      "material_text": "[株探] ネオマーケ Research Memo（4）：マーケティング支援実現のための独自プラットフォーム",
-      "material_url": "https://kabutan.jp/stock/news?code=3680&b=n202612110264",
+      "material_text": "[ニュース] (株)ホットリンク【3680】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55435,8 +55462,8 @@
       "pts_price": 123.0,
       "pts_change_pct": -4.65,
       "source": "PTS下落",
-      "material_text": "[株探] 財務上の特約が付された金銭消費貸借契約の締結に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503732/",
+      "material_text": "[ニュース] (株)リベルタ【4935】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55447,8 +55474,8 @@
       "pts_price": 2211.0,
       "pts_change_pct": -4.62,
       "source": "PTS下落",
-      "material_text": "[株探] Notice of Share Acquisition and New Subsidiary Consolidation",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261218/140120261218599356/",
+      "material_text": "[ニュース] ロードスターキャピタル(株)【3482】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55459,8 +55486,8 @@
       "pts_price": 733.0,
       "pts_change_pct": -4.56,
       "source": "PTS下落",
-      "material_text": "[株探] Nippon Aqua Achieves B Score in the CDP 2026 Climate Change ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261204/140120261204591768/",
+      "material_text": "[ニュース] (株)日本アクア【1429】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55471,8 +55498,8 @@
       "pts_price": 63800.0,
       "pts_change_pct": -4.49,
       "source": "PTS下落",
-      "material_text": "[株探] The Solar Power Generation and the Impact of the Temporary O",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261208/140120261208593024/",
+      "material_text": "[ニュース] カナディアン・ソーラー・インフラ投資法人【9284】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55483,8 +55510,8 @@
       "pts_price": 1065.0,
       "pts_change_pct": -4.48,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【ＭＡＣＤ｜買い／売りサイン】引け　買い＝ 75 銘柄　売り＝ 37 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=9416&b=n202612250913",
+      "material_text": "[ニュース] (株)ビジョン【9416】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55495,8 +55522,8 @@
       "pts_price": 771.0,
       "pts_change_pct": -4.46,
       "source": "PTS下落",
-      "material_text": "[株探] Notice Regarding Organizational Change and Personnel Changes",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503383/",
+      "material_text": "[ニュース] テイクアンドギヴ・ニーズ（4331）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55507,8 +55534,8 @@
       "pts_price": 498.0,
       "pts_change_pct": -4.41,
       "source": "PTS下落",
-      "material_text": "[株探] 日本情報クリエイト、賃貸管理ソフト「賃貸革命10」とJBRの「24時間駆け付けサービス」の連携機能を提供開始",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261210/140120261210594497/",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55519,8 +55546,8 @@
       "pts_price": 2555.0,
       "pts_change_pct": -4.38,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 58 銘柄　逆転＝ 36 銘柄　(12月9日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8029&b=n202612090853",
+      "material_text": "[ニュース] (株)ルックホールディングス【8029】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55531,8 +55558,8 @@
       "pts_price": 488.0,
       "pts_change_pct": -4.31,
       "source": "PTS下落",
-      "material_text": "[株探] コーポレート・ガバナンスに関する報告書 2026/12/24",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502834/",
+      "material_text": "[ニュース] サイオス(株)【3744】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55543,8 +55570,8 @@
       "pts_price": 4550.0,
       "pts_change_pct": -4.11,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 155 銘柄　下抜け＝ 63 銘柄　(12月22日)",
-      "material_url": "https://kabutan.jp/stock/news?code=6524&b=n202612221007",
+      "material_text": "[ニュース] 湖北工業(株)【6524】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55555,8 +55582,8 @@
       "pts_price": 371.4,
       "pts_change_pct": -4.03,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表 《雲》｜上抜け／下抜け】引け　上抜け＝ 191 銘柄　下抜け＝ 59 銘柄　(12月28日)",
-      "material_url": "https://kabutan.jp/stock/news?code=2982&b=n202612280741",
+      "material_text": "[ニュース] (株)ＡＤワークスグループ【2982】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55567,8 +55594,8 @@
       "pts_price": 524.0,
       "pts_change_pct": -4.03,
       "source": "PTS下落",
-      "material_text": "[株探] 第26回学生限定立体アートコンペ「AAC2026」最終審査会・表彰式の動画を公開 ～最優秀賞作品がマンションのエントラン",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261225503355/",
+      "material_text": "[ニュース] (株)アーバネットコーポレーション【3242】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55579,8 +55606,8 @@
       "pts_price": 1224.0,
       "pts_change_pct": -4.0,
       "source": "PTS下落",
-      "material_text": "[株探] 新興市場銘柄ダイジェスト:rakumoが急騰、アイリッジがストップ高",
-      "material_url": "https://kabutan.jp/stock/news?code=4060&b=n202612280764",
+      "material_text": "[ニュース] rakumo(4060)、デジタルギフトの株主優待を拡充！ 500株保有時のデジタルギフトの額面を年1.5万円分⇒年2万",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55591,8 +55618,8 @@
       "pts_price": 265.0,
       "pts_change_pct": -3.99,
       "source": "PTS下落",
-      "material_text": "[株探] ZETA---レビュー・Q&A投稿数が1,850万件突破、蓄積ペースは従来の約2倍に",
-      "material_url": "https://kabutan.jp/stock/news?code=6031&b=n202612150491",
+      "material_text": "[ニュース] 株式会社レッドポイントがZETA株式会社＜6031＞株式の変更報告書を提出 - ｄメニューニュース",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55603,8 +55630,8 @@
       "pts_price": 2400.0,
       "pts_change_pct": -3.96,
       "source": "PTS下落",
-      "material_text": "[株探] 子会社による販売用不動産の売却に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261228/140120261228504304/",
+      "material_text": "[ニュース] (株)ＬＡホールディングス【2986】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55615,8 +55642,8 @@
       "pts_price": 1070.0,
       "pts_change_pct": -3.95,
       "source": "PTS下落",
-      "material_text": "[株探] （開示事項の経過）合同会社伊豆民泊の完全子会社化の完了に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261225/140120261224503122/",
+      "material_text": "[ニュース] (株)ブロードエンタープライズ【4415】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55627,8 +55654,8 @@
       "pts_price": 610.0,
       "pts_change_pct": -3.94,
       "source": "PTS下落",
-      "material_text": "[株探] 株主優待品の内容決定に関するお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261223/140120261223501559/",
+      "material_text": "[ニュース] (株)ネットスターズ【5590】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55639,8 +55666,8 @@
       "pts_price": 686.2,
       "pts_change_pct": -3.89,
       "source": "PTS下落",
-      "material_text": "[株探] ＥＧ Research Memo（2）：SNS投稿監視からサイバーセキュリティまでをワンストップで提供",
-      "material_url": "https://kabutan.jp/stock/news?code=3962&b=n202612290178",
+      "material_text": "[ニュース] (株)チェンジホールディングス【3962】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55651,8 +55678,8 @@
       "pts_price": 149.0,
       "pts_change_pct": -3.87,
       "source": "PTS下落",
-      "material_text": "[株探] 今週の【話題株ダイジェスト】 サンリツ、サイバトラス、アサカ理研 (12月21日～25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=3350&b=n202612260053",
+      "material_text": "[ニュース] (株)フォンツ・ホールディングス【3350】：掲示板 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55663,8 +55690,8 @@
       "pts_price": 817.0,
       "pts_change_pct": -3.77,
       "source": "PTS下落",
-      "material_text": "[株探] 利益成長“青天井”銘柄リスト【総集編】第4弾 37社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=6099&b=n202612241176",
+      "material_text": "[ニュース] エラン(6099)、デジタルギフトの株主優待を新設して夜間取引で19％も急騰！ 毎年12月末時点で300株以上を保有する",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55687,8 +55714,8 @@
       "pts_price": 517.0,
       "pts_change_pct": -3.72,
       "source": "PTS下落",
-      "material_text": "[株探] EMシステムズ、処方箋入力代行サービス「precal」の販売を開始",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261221/140120261221500131/",
+      "material_text": "[ニュース] イーエムシステムズ[4820]：法定事前開示書類（合併）（株式会社EMテクノロジー研究所） 2026年11月9日(適時開",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55699,8 +55726,8 @@
       "pts_price": 1667.0,
       "pts_change_pct": -3.7,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【均衡表｜3役好転／逆転】引け　好転＝ 30 銘柄　逆転＝ 70 銘柄　(11月24日)",
-      "material_url": "https://kabutan.jp/stock/news?code=4595&b=n202611240937",
+      "material_text": "[ニュース] (株)ミズホメディー【4595】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55711,8 +55738,8 @@
       "pts_price": 1182.0,
       "pts_change_pct": -3.67,
       "source": "PTS下落",
-      "material_text": "[株探] ムゲンＥが後場大幅安、２６年１２月期の営業利益や配当を大幅下方修正",
-      "material_url": "https://kabutan.jp/stock/news?code=3299&b=n202612220912",
+      "material_text": "[ニュース] (株)ムゲンエステート【3299】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55723,8 +55750,8 @@
       "pts_price": 1215.0,
       "pts_change_pct": -3.65,
       "source": "PTS下落",
-      "material_text": "[株探] プレミックス工場の新設についてのお知らせ",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261218/140120261218599268/",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55735,8 +55762,8 @@
       "pts_price": 1300.0,
       "pts_change_pct": -3.63,
       "source": "PTS下落",
-      "material_text": "[株探] 上方修正“先回り”、26年12月期【業績上振れ】候補 42社選出 ＜成長株特集＞",
-      "material_url": "https://kabutan.jp/stock/news?code=4642&b=n202612270050",
+      "material_text": "[ニュース] オリジナル設計(株)【4642】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55747,8 +55774,8 @@
       "pts_price": 533.0,
       "pts_change_pct": -3.62,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の注目個別銘柄：不動テトラ、ニチレイ、ヤーマンなど",
-      "material_url": "https://kabutan.jp/stock/news?code=6630&b=n202612280828",
+      "material_text": "[ニュース] ヤーマン(株)【6630】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55759,8 +55786,8 @@
       "pts_price": 1737.0,
       "pts_change_pct": -3.55,
       "source": "PTS下落",
-      "material_text": "[株探] オロについて、ヴァレックス・パートナーズは保有割合が減少したと報告 [変更報告書No.8]",
-      "material_url": "https://kabutan.jp/stock/news?code=3983&b=n202612280732",
+      "material_text": "[ニュース] 株式会社ヴァレックス・パートナーズが株式会社オロ＜3983＞株式の変更報告書を提出（保有減少） - ｄメニューニュース",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55771,8 +55798,8 @@
       "pts_price": 278.0,
       "pts_change_pct": -3.47,
       "source": "PTS下落",
-      "material_text": "[株探] Notice Regarding Cancellation of Treasury Shares",
-      "material_url": "https://kabutan.jp/disclosures/pdf/20261224/140120261224502596/",
+      "material_text": "[ニュース] アライドテレシスホールディングス(株)【6835】：決算情報 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55783,8 +55810,8 @@
       "pts_price": 3910.0,
       "pts_change_pct": -3.46,
       "source": "PTS下落",
-      "material_text": "[株探] 北海コカ、1-9月期(3Q累計)経常が23％減益で着地・7-9月期も13％減益",
-      "material_url": "https://kabutan.jp/stock/news?code=2573&b=k202611050147",
+      "material_text": "[ニュース] 北海道コカ・コーラボトリング（2573）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサ",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55795,8 +55822,8 @@
       "pts_price": 61800.0,
       "pts_change_pct": -3.44,
       "source": "PTS下落",
-      "material_text": "[株探] 本日の【ゴールデンクロス／デッドクロス】引け　GC＝ 173 銘柄　DC＝ 38 銘柄　(12月25日)",
-      "material_url": "https://kabutan.jp/stock/news?code=8963&b=n202612250915",
+      "material_text": "",
+      "material_url": "",
       "material_all": ""
     },
     {
@@ -55807,8 +55834,8 @@
       "pts_price": 361.2,
       "pts_change_pct": -3.42,
       "source": "PTS下落",
-      "material_text": "[株探] ナイガイが切り返し急、アセットバリューの５％超保有が判明",
-      "material_url": "https://kabutan.jp/stock/news?code=8013&b=n202612280203",
+      "material_text": "[ニュース] (株)ナイガイ【8013】：株主優待 - Yahoo!ファイナンス",
+      "material_url": "",
       "material_all": ""
     }
   ]
