@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T16:06:00+09:00",
-  "updated_at_display": "12/30 16:06",
+  "updated_at": "2026-12-30T16:34:00+09:00",
+  "updated_at_display": "12/30 16:34",
   "count": 2242,
   "stocks": [
     {
@@ -566,7 +566,7 @@
       "vol_150d": 283.62,
       "trading_value": 824.6,
       "source": "売買代金",
-      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo! JAPAN",
+      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1079,7 +1079,7 @@
       "vol_150d": 79.64,
       "trading_value": 5.8,
       "source": "高ボラ",
-      "material_text": "[ニュース] イメージワン[2667]：株式会社海帆との基本合意書の締結に関するお知らせ 2026年12月24日(適時開示) ：日経会",
+      "material_text": "[ニュース] イメージワン[2667]の株価・株主優待など。 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -1295,7 +1295,7 @@
       "vol_150d": 234.41,
       "trading_value": 8.2,
       "source": "高ボラ",
-      "material_text": "[ニュース] ウインテスト（6721）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_text": "[ニュース] ウインテスト(株)【6721】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1781,7 +1781,7 @@
       "vol_150d": 160.99,
       "trading_value": 12188.9,
       "source": "売買代金",
-      "material_text": "[ニュース] キオクシア株1年で株価2.5倍 27年も市場の主役候補、焦点は株主還元 - 日経ヴェリタス - 日本経済新聞",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -23879,7 +23879,7 @@
       "change_pct": -0.42,
       "market_cap": 3662.0,
       "ytd_perf": 37.7,
-      "year_start_price": 4934.6,
+      "year_start_price": 4934.5,
       "intraday_vol": 2.05,
       "vol_3d": 4.88,
       "vol_5d": 5.61,
@@ -25271,7 +25271,7 @@
       "vol_150d": 82.51,
       "trading_value": 569.5,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ディスコ【6146】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ディスコ【6146】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -39176,7 +39176,7 @@
       "vol_150d": 35.12,
       "trading_value": 372.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60559,7 +60559,7 @@
       "pts_price": 5785.0,
       "pts_change_pct": 39.4,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 鹿島[1812]：株式会社不動テトラ株式（証券コード：1813）に対する公開買付けの開始に関するお知らせ 2026年12",
       "material_url": "",
       "material_all": ""
     },
@@ -60775,7 +60775,7 @@
       "pts_price": 1270.0,
       "pts_change_pct": 3.76,
       "source": "PTS上昇",
-      "material_text": "[ニュース] TOPIX先物：25日清算値＝15ポイント安、3916ポイント - 株探",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -60787,7 +60787,7 @@
       "pts_price": 614.0,
       "pts_change_pct": 3.72,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)中村超硬【6166】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60823,7 +60823,7 @@
       "pts_price": 245.0,
       "pts_change_pct": 3.38,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 大幸薬品（4574）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
       "material_url": "",
       "material_all": ""
     },
@@ -60919,7 +60919,7 @@
       "pts_price": 96.5,
       "pts_change_pct": 2.66,
       "source": "PTS上昇",
-      "material_text": "[ニュース] イメージワン[2667]：株式会社海帆との基本合意書の締結に関するお知らせ 2026年12月24日(適時開示) ：日経会",
+      "material_text": "[ニュース] イメージワン[2667]の株価・株主優待など。 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -60931,7 +60931,7 @@
       "pts_price": 3100.0,
       "pts_change_pct": 2.65,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] アサカ理研（5724）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
       "material_url": "",
       "material_all": ""
     },
@@ -61027,7 +61027,7 @@
       "pts_price": 3854.0,
       "pts_change_pct": 2.09,
       "source": "PTS上昇",
-      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo! JAPAN",
+      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61099,7 +61099,7 @@
       "pts_price": 154.9,
       "pts_change_pct": 1.91,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)ティムス【4891】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ティムス[4891]の株価・株主優待など。 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -61327,7 +61327,7 @@
       "pts_price": 79.0,
       "pts_change_pct": 1.28,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] ジェイ・エスコム ホールディングス(株)【3779】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61411,9 +61411,9 @@
       "pts_price": 1880.0,
       "pts_change_pct": 1.18,
       "source": "PTS上昇",
-      "material_text": "[ニュース] Orchestra Holdings（6533）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニ",
-      "material_url": "",
-      "material_all": ""
+      "material_text": "[IR/本日] 当社株式の監理銘柄（審査中）指定に関するお知らせ",
+      "material_url": "https://www.release.tdnet.info/inbs/140120261230505038.pdf",
+      "material_all": "[本日] 当社株式の監理銘柄（審査中）指定に関するお知らせ"
     },
     {
       "code": "7803",
@@ -61471,7 +61471,7 @@
       "pts_price": 1250.0,
       "pts_change_pct": 1.13,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 韓国KOSPI、機関の1.5兆ウォン「防波堤」で5246に終了…外国人は4000億ウォン売り越し - BigGo ファイ",
+      "material_text": "[ニュース] (株)ＥＬＥＭＥＮＴＳ【5246】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61483,7 +61483,7 @@
       "pts_price": 136.5,
       "pts_change_pct": 1.11,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ステムリム【4599】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61531,7 +61531,7 @@
       "pts_price": 685.0,
       "pts_change_pct": 1.03,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ＦＲＯＮＴＥＯ【2158】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61675,7 +61675,7 @@
       "pts_price": 6441.1,
       "pts_change_pct": -7.2,
       "source": "PTS下落",
-      "material_text": "[ニュース] きんでん（1944）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_text": "[ニュース] きんでん[1944]：株式会社弘電社（証券コード：1948）の株券に対する公開買付けの結果及び関連会社の異動に関するお知",
       "material_url": "",
       "material_all": ""
     },
@@ -61687,7 +61687,7 @@
       "pts_price": 300.0,
       "pts_change_pct": -6.83,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ＪＡＬＣＯホールディングス(株)【6625】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61771,7 +61771,7 @@
       "pts_price": 3245.0,
       "pts_change_pct": -3.57,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)マースグループホールディングス【6419】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61879,7 +61879,7 @@
       "pts_price": 44.0,
       "pts_change_pct": -2.22,
       "source": "PTS下落",
-      "material_text": "[ニュース] モダリス（4883）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_text": "[ニュース] (株)モダリス【4883】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61999,7 +61999,7 @@
       "pts_price": 1075.0,
       "pts_change_pct": -1.83,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ＧＭＯフィナンシャルホールディングス(株)【7177】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62059,7 +62059,7 @@
       "pts_price": 102000.0,
       "pts_change_pct": -1.73,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] エスコンジャパンリート投資法人【2971】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62071,7 +62071,7 @@
       "pts_price": 51.1,
       "pts_change_pct": -1.73,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ＡＮＡＰホールディングス【3189】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62107,7 +62107,7 @@
       "pts_price": 1571.0,
       "pts_change_pct": -1.63,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 伯東[7433]：株式分割および株式分割に伴う定款の一部変更に関するお知らせ 2026年7月29日(適時開示) ：日経会",
       "material_url": "",
       "material_all": ""
     },
@@ -62131,7 +62131,7 @@
       "pts_price": 62.0,
       "pts_change_pct": -1.59,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)アースインフィニティ【7692】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62191,7 +62191,7 @@
       "pts_price": 1918.0,
       "pts_change_pct": -1.39,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)正興電機製作所【6653】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62251,7 +62251,7 @@
       "pts_price": 537.0,
       "pts_change_pct": -1.29,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] レーティング＞LINK&M(2170)に強気格付け観測(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62359,7 +62359,7 @@
       "pts_price": 159.0,
       "pts_change_pct": -1.24,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] ウインテスト(株)【6721】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62407,7 +62407,7 @@
       "pts_price": 17.8,
       "pts_change_pct": -1.11,
       "source": "PTS下落",
-      "material_text": "[ニュース] ＣＲＡＶＩＡ(株)【6573】：株価チャート - Yahoo! JAPAN",
+      "material_text": "[ニュース] ＣＲＡＶＩＡ(株)【6573】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62467,7 +62467,7 @@
       "pts_price": 513.0,
       "pts_change_pct": -0.97,
       "source": "PTS下落",
-      "material_text": "[ニュース] シンシア（7782）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO ",
+      "material_text": "[ニュース] シンシア（7782）の株主優待｜国内株式 - SBI証券",
       "material_url": "",
       "material_all": ""
     },
@@ -62503,7 +62503,7 @@
       "pts_price": 1535.5,
       "pts_change_pct": -0.94,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] セルシス[3663]の株価・株主優待など。 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -62611,7 +62611,7 @@
       "pts_price": 2430.1,
       "pts_change_pct": -0.79,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 日東紡【3110】：株主優待 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62623,7 +62623,7 @@
       "pts_price": 2502.1,
       "pts_change_pct": -0.79,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] フジクラ【5803】株価「高値から7割安」、業績に先行するハイパースケーラーの「ある指標」を独自分析、見えた今後の焦点と",
       "material_url": "",
       "material_all": ""
     },
@@ -62659,7 +62659,7 @@
       "pts_price": 1810.0,
       "pts_change_pct": -0.77,
       "source": "PTS下落",
-      "material_text": "[ニュース] 【IPO】ネイス＜589A＞---初値は1476円（公開価格1320円） - 株探",
+      "material_text": "[ニュース] 静岡県の人口、3万1476人減 減少数は全国2番目 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
