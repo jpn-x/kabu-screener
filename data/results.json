@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:06:00+09:00",
-  "updated_at_display": "12/31 15:06",
+  "updated_at": "2026-12-31T15:26:00+09:00",
+  "updated_at_display": "12/31 15:26",
   "count": 2242,
   "stocks": [
     {
@@ -1457,7 +1457,7 @@
       "vol_150d": 34.9,
       "trading_value": 3.0,
       "source": "高ボラ",
-      "material_text": "[ニュース] 多木化学[4025]：資本コストや株価を意識した経営の実現に向けた対応について（アップデート） 2026年11月30日(",
+      "material_text": "[ニュース] 多木化学(株)【4025】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -3050,7 +3050,7 @@
       "vol_150d": 104.12,
       "trading_value": 0.9,
       "source": "出来高",
-      "material_text": "[ニュース] 「TOPIX先物」手口情報（30日夜間） バークレイズ証券取引高トップ、3月限6085枚 - 株探",
+      "material_text": "[ニュース] アーキテクツ・スタジオ・ジャパン(株)【6085】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -18170,7 +18170,7 @@
       "vol_150d": 31.62,
       "trading_value": 318.9,
       "source": "売買代金",
-      "material_text": "[ニュース] 【NTT（9432）とソフトバンク（9434）の株価】10月2日の終値は169.9円・237.4円。ポイントの優待と配当",
+      "material_text": "[ニュース] ＮＴＴ(株)【9432】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -23906,7 +23906,7 @@
       "change_pct": -0.42,
       "market_cap": 3662.0,
       "ytd_perf": 37.7,
-      "year_start_price": 4934.6,
+      "year_start_price": 4934.5,
       "intraday_vol": 2.05,
       "vol_3d": 4.88,
       "vol_5d": 5.61,
@@ -25271,7 +25271,7 @@
       "vol_150d": 82.51,
       "trading_value": 569.5,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ディスコ【6146】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -26189,7 +26189,7 @@
       "vol_150d": 21.06,
       "trading_value": 223.4,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -26729,7 +26729,7 @@
       "vol_150d": 37.13,
       "trading_value": 217.7,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ＩＨＩ【7013】：株価・株式情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -38204,7 +38204,7 @@
       "vol_150d": 35.31,
       "trading_value": 474.3,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] (株)日立製作所【6501】：掲示板 - Yahoo! JAPAN",
       "material_url": "",
       "material_all": ""
     },
@@ -60559,7 +60559,7 @@
       "pts_price": 724.0,
       "pts_change_pct": 16.03,
       "source": "PTS上昇",
-      "material_text": "[ニュース] サイオス(株)【3744】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -60907,7 +60907,7 @@
       "pts_price": 270.0,
       "pts_change_pct": 2.27,
       "source": "PTS上昇",
-      "material_text": "[ニュース] 新日本理化(株)【4406】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61063,7 +61063,7 @@
       "pts_price": 701.0,
       "pts_change_pct": 1.74,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ライフサイエンスAI事業の黒字化に向けた取り組み進む FRONTEO＜2158＞ - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61099,7 +61099,7 @@
       "pts_price": 495.0,
       "pts_change_pct": 1.64,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 駅探（3646）、デジタルギフトの株主優待を拡充して配当＋優待利回り＝11％超に！ 3月末と9月末に500株を1年以上継",
       "material_url": "",
       "material_all": ""
     },
@@ -61243,7 +61243,7 @@
       "pts_price": 137.0,
       "pts_change_pct": 1.48,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)倉元製作所【5216】：適時開示情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61387,7 +61387,7 @@
       "pts_price": 16.2,
       "pts_change_pct": 1.25,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)小僧寿し第3回新株予約権【99739】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61411,7 +61411,7 @@
       "pts_price": 74.9,
       "pts_change_pct": 1.22,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)フォーサイド【2330】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61627,7 +61627,7 @@
       "pts_price": 180.0,
       "pts_change_pct": -25.93,
       "source": "PTS下落",
-      "material_text": "[ニュース] トラース・オン・プロダクト（6696）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
+      "material_text": "[ニュース] (株)トラース・オン・プロダクト【6696】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!",
       "material_url": "",
       "material_all": ""
     },
@@ -61747,7 +61747,7 @@
       "pts_price": 16.4,
       "pts_change_pct": -3.53,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61771,7 +61771,7 @@
       "pts_price": 11.6,
       "pts_change_pct": -3.33,
       "source": "PTS下落",
-      "material_text": "[ニュース] GCC経営™分析レポート:北浜キャピタルパートナーズ(東証スタンダード 証券コード:2134)31億円の資金で78.49",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62299,7 +62299,7 @@
       "pts_price": 43.4,
       "pts_change_pct": -1.36,
       "source": "PTS下落",
-      "material_text": "[ニュース] 「TOPIX先物」手口情報（30日夜間） バークレイズ証券取引高トップ、3月限6085枚 - 株探",
+      "material_text": "[ニュース] アーキテクツ・スタジオ・ジャパン(株)【6085】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62371,7 +62371,7 @@
       "pts_price": 69.1,
       "pts_change_pct": -1.29,
       "source": "PTS下落",
-      "material_text": "[ニュース] ＵＮＩＶＡ・Ｏａｋホールディングス[3113]：連結子会社・株式会社ユニヴァ・ペイキャストが提供する「UnivaPay」",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
