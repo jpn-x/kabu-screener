@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T15:46:00+09:00",
-  "updated_at_display": "12/31 15:46",
+  "updated_at": "2026-12-31T16:06:00+09:00",
+  "updated_at_display": "12/31 16:06",
   "count": 2242,
   "stocks": [
     {
@@ -350,7 +350,7 @@
       "vol_150d": 37.45,
       "trading_value": 4.0,
       "source": "値上がり率",
-      "material_text": "",
+      "material_text": "[ニュース] サイオス(株)【3744】：株つぶやき - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1133,7 +1133,7 @@
       "vol_150d": 47.62,
       "trading_value": 39.2,
       "source": "高ボラ",
-      "material_text": "[ニュース] オンコセラピー・サイエンス(株)【4564】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] オンコセラピー・サイエンス(株)【4564】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1349,7 +1349,7 @@
       "vol_150d": 100.69,
       "trading_value": 17.8,
       "source": "高ボラ",
-      "material_text": "[ニュース] ＧＭＯグローバルサイン・ホールディングス(株)【3788】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -23906,7 +23906,7 @@
       "change_pct": -0.42,
       "market_cap": 3662.0,
       "ytd_perf": 37.7,
-      "year_start_price": 4934.6,
+      "year_start_price": 4934.5,
       "intraday_vol": 2.05,
       "vol_3d": 4.88,
       "vol_5d": 5.61,
@@ -60751,7 +60751,7 @@
       "pts_price": 52.7,
       "pts_change_pct": 3.33,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ファンペップ【4881】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60775,7 +60775,7 @@
       "pts_price": 16.5,
       "pts_change_pct": 3.12,
       "source": "PTS上昇",
-      "material_text": "[ニュース] オンコセラピー・サイエンス(株)【4564】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] オンコセラピー・サイエンス(株)【4564】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60907,7 +60907,7 @@
       "pts_price": 270.0,
       "pts_change_pct": 2.27,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] 新日本理化(株)【4406】：株価・株式情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60967,7 +60967,7 @@
       "pts_price": 198.0,
       "pts_change_pct": 2.06,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)Ａｉｍｉｎｇ【3911】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61039,7 +61039,7 @@
       "pts_price": 1540.0,
       "pts_change_pct": 1.78,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] メディアドゥ(3678)、4期連続の「増配」を発表し、配当利回り8.1％に！ 年間配当は3年で4.5倍に増加、2027年",
       "material_url": "",
       "material_all": ""
     },
@@ -61111,7 +61111,7 @@
       "pts_price": 559.0,
       "pts_change_pct": 1.64,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] クラスターテクノロジー(株)【4240】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61123,7 +61123,7 @@
       "pts_price": 1321.0,
       "pts_change_pct": 1.62,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)バリューＨＲ【6078】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61159,7 +61159,7 @@
       "pts_price": 120.9,
       "pts_change_pct": 1.6,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ガソリン補助対応…予備費1兆1459億円追加支出へ 11月に基金枯渇見込みのため（2026年10月29日掲載） - 日テ",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61327,7 +61327,7 @@
       "pts_price": 1320.5,
       "pts_change_pct": 1.34,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] ACSL(6232)発行価格決定 - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -61447,7 +61447,7 @@
       "pts_price": 210.5,
       "pts_change_pct": 1.2,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)ペッパーフードサービス【3053】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61627,7 +61627,7 @@
       "pts_price": 180.0,
       "pts_change_pct": -25.93,
       "source": "PTS下落",
-      "material_text": "[ニュース] トラース・オン・プロダクト【6696】 一株あたり利益の推移 - ストレイナー",
+      "material_text": "[ニュース] トラース・オン・プロダクト（6696）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
       "material_url": "",
       "material_all": ""
     },
@@ -61663,7 +61663,7 @@
       "pts_price": 1266.0,
       "pts_change_pct": -19.11,
       "source": "PTS下落",
-      "material_text": "[ニュース] 日本ケミコン(株)【6997】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61687,7 +61687,7 @@
       "pts_price": 650.0,
       "pts_change_pct": -8.06,
       "source": "PTS下落",
-      "material_text": "[ニュース] シンクレイヤ(株)【1724】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 東証REIT指数先物：28日清算値＝6.5ポイント高、1724ポイント - 株探",
       "material_url": "",
       "material_all": ""
     },
@@ -61867,7 +61867,7 @@
       "pts_price": 166.0,
       "pts_change_pct": -2.35,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] TOPIX先物：15日寄り付き＝62ポイント安、4056ポイント - 株探",
       "material_url": "",
       "material_all": ""
     },
@@ -61939,7 +61939,7 @@
       "pts_price": 990.0,
       "pts_change_pct": -1.98,
       "source": "PTS下落",
-      "material_text": "[ニュース] サンネクスタグループ(株)財務諸表 | 8945.T 財務諸表と業績データ - BigGo ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -62035,7 +62035,7 @@
       "pts_price": 15.7,
       "pts_change_pct": -1.88,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] REVOLUTION（8894）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト -",
       "material_url": "",
       "material_all": ""
     },
@@ -62263,7 +62263,7 @@
       "pts_price": 699.0,
       "pts_change_pct": -1.41,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] (株)識学【7049】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62611,7 +62611,7 @@
       "pts_price": 2900.0,
       "pts_change_pct": -1.02,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 長栄（2993）の記事・開示 - Tokyo Brief",
       "material_url": "",
       "material_all": ""
     },
@@ -62671,7 +62671,7 @@
       "pts_price": 4600.0,
       "pts_change_pct": -0.97,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] (株)精工技研【6834】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62695,7 +62695,7 @@
       "pts_price": 41.6,
       "pts_change_pct": -0.95,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 【4833】株式会社Def consulting 事業概要と成長戦略に関するIRインタビュー - インベスターナビ",
       "material_url": "",
       "material_all": ""
     },
