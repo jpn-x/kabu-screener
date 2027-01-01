@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T12:45:00+09:00",
-  "updated_at_display": "01/01 12:45",
-  "count": 2242,
+  "updated_at": "2027-01-01T13:06:00+09:00",
+  "updated_at_display": "01/01 13:06",
+  "count": 2241,
   "stocks": [
     {
       "code": "195A",
@@ -890,7 +890,7 @@
       "vol_150d": 117.12,
       "trading_value": 7.8,
       "source": "高ボラ",
-      "material_text": "[ニュース] クリングルファーマ(株)【4884】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] クリングルファーマ(株)【4884】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1349,7 +1349,7 @@
       "vol_150d": 100.69,
       "trading_value": 17.8,
       "source": "高ボラ",
-      "material_text": "[ニュース] ＧＭＯグローバルサイン・ホールディングス(株)【3788】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -4751,7 +4751,7 @@
       "vol_150d": 51.7,
       "trading_value": 240.7,
       "source": "売買代金",
-      "material_text": "[ニュース] 商船三井が1株を3株に分割、株価は上場来高値を更新。新NISAで100株買ったら、6月の配当はいくら？（LIMO） - ",
+      "material_text": "[ニュース] 商船三井[9104]：株式分割、定款一部変更、配当予想の修正及び株主優待制度の変更に関するお知らせ 2026年11月9日",
       "material_url": "",
       "material_all": ""
     },
@@ -7207,33 +7207,6 @@
       "vol_120d": 20.23,
       "vol_150d": 27.23,
       "trading_value": 2.9,
-      "source": "出来高",
-      "material_text": "",
-      "material_url": "",
-      "material_all": ""
-    },
-    {
-      "code": "2315",
-      "name": "ＣＡＩＣＡ　ＤＩＧＩＴＡＬ",
-      "market": "スタンダード（内国株式）",
-      "close": 48.0,
-      "change_pct": -2.04,
-      "market_cap": 83.0,
-      "ytd_perf": -50.0,
-      "year_start_price": 96.0,
-      "intraday_vol": 4.08,
-      "vol_3d": 31.82,
-      "vol_5d": 32.56,
-      "vol_20d": 29.79,
-      "vol_30d": 28.57,
-      "vol_40d": 26.79,
-      "vol_50d": 41.67,
-      "vol_60d": 41.18,
-      "vol_80d": 45.59,
-      "vol_100d": 55.17,
-      "vol_120d": 52.46,
-      "vol_150d": 47.76,
-      "trading_value": 2.1,
       "source": "出来高",
       "material_text": "",
       "material_url": "",
@@ -12311,7 +12284,7 @@
       "vol_150d": 191.59,
       "trading_value": 237.6,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ベイカレント【6532】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ベイカレント | 6532.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61075,7 +61048,7 @@
       "pts_price": 240.0,
       "pts_change_pct": 1.69,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＨＯＵＳＥＩ(株)【5035】：配当情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] HOUSEI（5035）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
       "material_url": "",
       "material_all": ""
     },
@@ -61519,7 +61492,7 @@
       "pts_price": 2818.0,
       "pts_change_pct": 1.06,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)神戸物産【3038】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61699,7 +61672,7 @@
       "pts_price": 717.0,
       "pts_change_pct": -7.72,
       "source": "PTS下落",
-      "material_text": "[ニュース] チタン工業(株)【4098】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "[ニュース] チタン工業（4098）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
       "material_url": "",
       "material_all": ""
     },
@@ -62419,7 +62392,7 @@
       "pts_price": 1504.0,
       "pts_change_pct": -1.25,
       "source": "PTS下落",
-      "material_text": "[ニュース] バローホールディングス（9956）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト ",
+      "material_text": "[ニュース] (株)バローホールディングス【9956】：株価チャート - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
