@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T15:24:00+09:00",
-  "updated_at_display": "01/01 15:24",
+  "updated_at": "2027-01-01T15:44:00+09:00",
+  "updated_at_display": "01/01 15:44",
   "count": 2242,
   "stocks": [
     {
@@ -80,7 +80,7 @@
       "vol_150d": 125.45,
       "trading_value": 2.2,
       "source": "値上がり率",
-      "material_text": "",
+      "material_text": "[ニュース] (株)トーシンホールディングス【9444】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -566,7 +566,7 @@
       "vol_150d": 283.62,
       "trading_value": 824.6,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] サイバートラスト(株)【4498】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -1403,7 +1403,7 @@
       "vol_150d": 34.9,
       "trading_value": 3.0,
       "source": "高ボラ",
-      "material_text": "[ニュース] 多木化学(株)【4025】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] TOPIX先物：20日清算値＝51ポイント安、4025ポイント - 株探",
       "material_url": "",
       "material_all": ""
     },
@@ -4697,7 +4697,7 @@
       "vol_150d": 51.7,
       "trading_value": 240.7,
       "source": "売買代金",
-      "material_text": "[ニュース] 商船三井が1株を3株に分割、株価は上場来高値を更新。新NISAで100株買ったら、6月の配当はいくら？（LIMO） - ",
+      "material_text": "[ニュース] 商船三井[9104]：株式分割、定款一部変更、配当予想の修正及び株主優待制度の変更に関するお知らせ 2026年11月9日",
       "material_url": "",
       "material_all": ""
     },
@@ -47411,7 +47411,7 @@
       "vol_150d": 30.72,
       "trading_value": 590.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 後場に注目すべき3つのポイント～半導体関連株や内需関連株の一角に売り(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日経平均は202円安、6万円はさみ方向感定まらない動き(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60763,7 +60763,7 @@
       "pts_price": 28.9,
       "pts_change_pct": 3.21,
       "source": "PTS上昇",
-      "material_text": "[ニュース] グロースパートナーズ株式会社と古川　徳厚がアンジェス株式会社＜4563＞株式の変更報告書を提出（保有減少） - ｄメニュ",
+      "material_text": "[ニュース] アンジェス（4563）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
       "material_url": "",
       "material_all": ""
     },
@@ -61903,7 +61903,7 @@
       "pts_price": 130.0,
       "pts_change_pct": -2.26,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)リンクバル【6046】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] リンクバル（6046）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
       "material_url": "",
       "material_all": ""
     },
@@ -62311,7 +62311,7 @@
       "pts_price": 5580.0,
       "pts_change_pct": -1.34,
       "source": "PTS下落",
-      "material_text": "[ニュース] WTI原油価格連動型上場投信【1671】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] WTI原油価格連動型上場投信【1671】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62455,7 +62455,7 @@
       "pts_price": 905.0,
       "pts_change_pct": -1.2,
       "source": "PTS下落",
-      "material_text": "[ニュース] アルー（7043）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO |",
+      "material_text": "[ニュース] アルー[7043]：クインテグラル株式会社×アルー株式会社 共催セミナー「次世代リーダーの選抜研修を見直す4つの問い」開",
       "material_url": "",
       "material_all": ""
     },
