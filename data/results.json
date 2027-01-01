@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T23:50:00+09:00",
-  "updated_at_display": "01/01 23:50",
+  "updated_at": "2027-01-02T00:34:00+09:00",
+  "updated_at_display": "01/02 00:34",
   "count": 2242,
   "stocks": [
     {
@@ -80,7 +80,7 @@
       "vol_150d": 125.45,
       "trading_value": 2.2,
       "source": "値上がり率",
-      "material_text": "[ニュース] (株)トーシンホールディングス【9444】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)トーシンホールディングス【9444】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -809,7 +809,7 @@
       "vol_150d": 77.63,
       "trading_value": 0.6,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)マックハウス【7603】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ジーイエット(株)【7603】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -7181,7 +7181,7 @@
       "vol_150d": 96.98,
       "trading_value": 916.7,
       "source": "売買代金",
-      "material_text": "[ニュース] イビデン、今期経常を6％上方修正・最高益予想を上乗せ、期末配当を10円に修正 - 株探",
+      "material_text": "[ニュース] 「パチンコ店賃料は安定収入源、全国シェア1割目標 」 発見！含み益銘柄③ - 日経ヴェリタス - 日本経済新聞",
       "material_url": "",
       "material_all": ""
     },
@@ -19034,7 +19034,7 @@
       "vol_150d": 102.55,
       "trading_value": 404.7,
       "source": "売買代金",
-      "material_text": "[ニュース] リクルートホールディングス（6098）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
+      "material_text": "[ニュース] 株価が半年で「166％超」上昇…リクルートHD（6098）に買いが殺到している理由【注目の業種・銘柄一覧】 - トウシル",
       "material_url": "",
       "material_all": ""
     },
@@ -19358,7 +19358,7 @@
       "vol_150d": 120.48,
       "trading_value": 537.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 村田製作所（6981）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
+      "material_text": "[ニュース] (株)村田製作所【6981】：株価・株式情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -39176,7 +39176,7 @@
       "vol_150d": 35.12,
       "trading_value": 372.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 東京海上ホールディングス(株)【8766】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -47519,7 +47519,7 @@
       "vol_150d": 30.72,
       "trading_value": 590.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 後場に注目すべき3つのポイント～半導体関連株や内需関連株の一角に売り(フィスコ) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 日経平均は202円安、6万円はさみ方向感定まらない動き(フィスコ) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60619,7 +60619,7 @@
       "pts_price": 73.1,
       "pts_change_pct": 5.94,
       "source": "PTS上昇",
-      "material_text": "[ニュース] ＡｐｐＢａｎｋ(株)【6177】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ＡｐｐＢａｎｋ(株)【6177】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60643,7 +60643,7 @@
       "pts_price": 23.2,
       "pts_change_pct": 5.45,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)マックハウス【7603】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ジーイエット(株)【7603】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61171,7 +61171,7 @@
       "pts_price": 6296.8,
       "pts_change_pct": 1.59,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] ＮＥＣ【6701】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61519,7 +61519,7 @@
       "pts_price": 2818.0,
       "pts_change_pct": 1.06,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)神戸物産【3038】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61723,7 +61723,7 @@
       "pts_price": 63.0,
       "pts_change_pct": -4.55,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ＪＮグループ【6634】：掲示板 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ＪＮグループ【6634】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61747,7 +61747,7 @@
       "pts_price": 16.4,
       "pts_change_pct": -3.53,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：現物信用売買内訳時系列 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)ｅｎｉｓｈ【3667】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61915,7 +61915,7 @@
       "pts_price": 2830.0,
       "pts_change_pct": -2.08,
       "source": "PTS下落",
-      "material_text": "[ニュース] (株)セック【3741】：決算情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)セック【3741】：掲示板 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62095,7 +62095,7 @@
       "pts_price": 5200.0,
       "pts_change_pct": -1.72,
       "source": "PTS下落",
-      "material_text": "[ニュース] 村田製作所（6981）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
+      "material_text": "[ニュース] (株)村田製作所【6981】：株価・株式情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62239,7 +62239,7 @@
       "pts_price": 67.0,
       "pts_change_pct": -1.47,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] タカキュー（8166）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO",
       "material_url": "",
       "material_all": ""
     },
