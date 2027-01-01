@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:26:00+09:00",
-  "updated_at_display": "01/01 12:26",
+  "updated_at": "2027-01-01T12:45:00+09:00",
+  "updated_at_display": "01/01 12:45",
   "count": 2242,
   "stocks": [
     {
@@ -134,7 +134,7 @@
       "vol_150d": 49.81,
       "trading_value": 36.3,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)セルシード【7776】：株価・株式情報 - Yahoo!ファイナンス",
+      "material_text": "[ニュース] (株)セルシード【7776】：板気配 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -5912,7 +5912,7 @@
       "vol_150d": 95.01,
       "trading_value": 2847.1,
       "source": "売買代金",
-      "material_text": "[ニュース] ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる - 株探",
+      "material_text": "[ニュース] ２５日の動意株＞ソフバンＧ(ウエルスアドバイザー) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -12311,7 +12311,7 @@
       "vol_150d": 191.59,
       "trading_value": 237.6,
       "source": "売買代金",
-      "material_text": "[ニュース] (株)ベイカレント | 6532.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_text": "[ニュース] (株)ベイカレント【6532】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -19034,7 +19034,7 @@
       "vol_150d": 102.55,
       "trading_value": 404.7,
       "source": "売買代金",
-      "material_text": "[ニュース] リクルートホールディングス（6098）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
+      "material_text": "[ニュース] 株価が半年で「166％超」上昇…リクルートHD（6098）に買いが殺到している理由【注目の業種・銘柄一覧】 - トウシル",
       "material_url": "",
       "material_all": ""
     },
@@ -61075,7 +61075,7 @@
       "pts_price": 240.0,
       "pts_change_pct": 1.69,
       "source": "PTS上昇",
-      "material_text": "[ニュース] HOUSEI（5035）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIM",
+      "material_text": "[ニュース] ＨＯＵＳＥＩ(株)【5035】：配当情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61315,7 +61315,7 @@
       "pts_price": 720.0,
       "pts_change_pct": 1.41,
       "source": "PTS上昇",
-      "material_text": "[ニュース] (株)チェンジホールディングス【3962】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+      "material_text": "[ニュース] チェンジホールディングス[3962]：資本コストや株価を意識した経営の実現に向けた対応について 2026年6月26日(適",
       "material_url": "",
       "material_all": ""
     },
@@ -61807,7 +61807,7 @@
       "pts_price": 145.1,
       "pts_change_pct": -2.62,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] 米エヌビディア株、決算発表後に3350億ドルの時価総額変動も - Reuters",
       "material_url": "",
       "material_all": ""
     },
@@ -62551,7 +62551,7 @@
       "pts_price": 4340.0,
       "pts_change_pct": -1.07,
       "source": "PTS下落",
-      "material_text": "[ニュース] ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる - 株探",
+      "material_text": "[ニュース] ２５日の動意株＞ソフバンＧ(ウエルスアドバイザー) - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
