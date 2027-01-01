@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:06:00+09:00",
-  "updated_at_display": "01/01 12:06",
+  "updated_at": "2027-01-01T12:26:00+09:00",
+  "updated_at_display": "01/01 12:26",
   "count": 2242,
   "stocks": [
     {
@@ -836,7 +836,7 @@
       "vol_150d": 225.35,
       "trading_value": 14.6,
       "source": "高ボラ",
-      "material_text": "[ニュース] (株)メドレックス | 4586.T 株価動向とリアルタイム相場 - BigGo ファイナンス",
+      "material_text": "[ニュース] メドレックス（4586）ストップ高161円の先に何がある？一時金はわずか50万ドル、それでも時価総額が1日で約36億円増",
       "material_url": "",
       "material_all": ""
     },
@@ -4751,7 +4751,7 @@
       "vol_150d": 51.7,
       "trading_value": 240.7,
       "source": "売買代金",
-      "material_text": "[ニュース] 商船三井[9104]：株式分割、定款一部変更、配当予想の修正及び株主優待制度の変更に関するお知らせ 2026年11月9日",
+      "material_text": "[ニュース] 商船三井が1株を3株に分割、株価は上場来高値を更新。新NISAで100株買ったら、6月の配当はいくら？（LIMO） - ",
       "material_url": "",
       "material_all": ""
     },
@@ -5858,7 +5858,7 @@
       "vol_150d": 87.52,
       "trading_value": 582.0,
       "source": "売買代金",
-      "material_text": "[ニュース] 古河電気工業(株)【5801】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 古河電気工業(株)【5801】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -5912,7 +5912,7 @@
       "vol_150d": 95.01,
       "trading_value": 2847.1,
       "source": "売買代金",
-      "material_text": "[ニュース] ２５日の動意株＞ソフバンＧ(ウエルスアドバイザー) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる - 株探",
       "material_url": "",
       "material_all": ""
     },
@@ -19034,7 +19034,7 @@
       "vol_150d": 102.55,
       "trading_value": 404.7,
       "source": "売買代金",
-      "material_text": "[ニュース] 株価が半年で「166％超」上昇…リクルートHD（6098）に買いが殺到している理由【注目の業種・銘柄一覧】 - トウシル",
+      "material_text": "[ニュース] リクルートホールディングス（6098）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイ",
       "material_url": "",
       "material_all": ""
     },
@@ -21410,7 +21410,7 @@
       "vol_150d": 45.71,
       "trading_value": 233.9,
       "source": "売買代金",
-      "material_text": "[ニュース] ホンダ株が最高値圏、北米HV好調で躍進 日産巡る再編観測には懸念も - 日本経済新聞",
+      "material_text": "[ニュース] ホンダ(7267)の株価はなぜ上がる？EV戦略見直し後の業績回復と今後 - 日本投資機構株式会社",
       "material_url": "",
       "material_all": ""
     },
@@ -26189,7 +26189,7 @@
       "vol_150d": 21.06,
       "trading_value": 223.4,
       "source": "売買代金",
-      "material_text": "",
+      "material_text": "[ニュース] 三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など） - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -60883,7 +60883,7 @@
       "pts_price": 2140.0,
       "pts_change_pct": 2.39,
       "source": "PTS上昇",
-      "material_text": "[ニュース] アップデートレポート：5599 S＆J - 四季報オンライン",
+      "material_text": "[ニュース] S&J（5599）｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト - LIMO | くらしとお",
       "material_url": "",
       "material_all": ""
     },
@@ -60967,7 +60967,7 @@
       "pts_price": 198.0,
       "pts_change_pct": 2.06,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] (株)Ａｉｍｉｎｇ【3911】：今の株価の理由は？値動きの背景をAIが解説 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61339,7 +61339,7 @@
       "pts_price": 7090.0,
       "pts_change_pct": 1.29,
       "source": "PTS上昇",
-      "material_text": "",
+      "material_text": "[ニュース] サムコ(株)【6387】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -61735,7 +61735,7 @@
       "pts_price": 3290.0,
       "pts_change_pct": -3.66,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] アビスト（6087）の株主優待｜国内株式 - SBI証券",
       "material_url": "",
       "material_all": ""
     },
@@ -61807,7 +61807,7 @@
       "pts_price": 145.1,
       "pts_change_pct": -2.62,
       "source": "PTS下落",
-      "material_text": "[ニュース] 米エヌビディア株、決算発表後に3350億ドルの時価総額変動も - Reuters",
+      "material_text": "",
       "material_url": "",
       "material_all": ""
     },
@@ -61939,7 +61939,7 @@
       "pts_price": 990.0,
       "pts_change_pct": -1.98,
       "source": "PTS下落",
-      "material_text": "",
+      "material_text": "[ニュース] サンネクスタグループ(株)財務諸表 | 8945.T 財務諸表と業績データ - BigGo ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62491,7 +62491,7 @@
       "pts_price": 2060.0,
       "pts_change_pct": -1.1,
       "source": "PTS下落",
-      "material_text": "[ニュース] 古河電気工業(株)【5801】：株つぶやき - Yahoo!ファイナンス",
+      "material_text": "[ニュース] 古河電気工業(株)【5801】：決算情報 - Yahoo!ファイナンス",
       "material_url": "",
       "material_all": ""
     },
@@ -62551,7 +62551,7 @@
       "pts_price": 4340.0,
       "pts_change_pct": -1.07,
       "source": "PTS下落",
-      "material_text": "[ニュース] ２５日の動意株＞ソフバンＧ(ウエルスアドバイザー) - Yahoo!ファイナンス",
+      "material_text": "[ニュース] ソフトバンクＧなどＡＩ・半導体株が大幅安、データセンター建設への警戒感高まる - 株探",
       "material_url": "",
       "material_all": ""
     },
